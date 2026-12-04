@@ -1,11 +1,11 @@
 {
     "pdf_path": "daily_market_intelligence.pdf",
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "regime_code": "CONTRACTION",
     "regime_status": "RED: STRUCTURAL CONTRACTION",
     "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
     "max_exposure": "0% - 20%",
-    "pct_above_200": 52.3,
+    "pct_above_200": 53.5,
     "primary_ticker": "WDAY",
     "slot_tickers": [
         "WDAY"
@@ -14,42 +14,42 @@
         "WDAY"
     ],
     "top_runner": {
-        "ticker": "DCI",
+        "ticker": "MSM",
         "category": "Liquidity Sweep",
-        "rec_date": "2026-11-24",
-        "entry_pivot": 84.65,
-        "stop_loss": 80.12,
-        "peak_high": 93.17,
-        "latest_close": 90.87,
-        "max_gain_pct": 10.1,
-        "r_multiple": 1.9
+        "rec_date": "2026-11-28",
+        "entry_pivot": 109.84,
+        "stop_loss": 103.43,
+        "peak_high": 120.8,
+        "latest_close": 118.29,
+        "max_gain_pct": 10.0,
+        "r_multiple": 1.7
     },
     "top_br": null,
     "top_htf": null,
     "top_pp": null,
     "top_ls": {
         "Ticker": "WDAY",
-        "Close": 173.2,
+        "Close": 176.15,
         "Shelf_Level": 172.63,
         "Flush_Low": 169.85,
         "Sweep_Depth_%": 1.61,
-        "Headroom_%": 31.3,
+        "Headroom_%": 29.1,
         "Vol_Ratio": "1.54x",
-        "Conviction_Score": 9.66,
-        "Pivot_Trigger": 175.89,
+        "Conviction_Score": 7.79,
+        "Pivot_Trigger": 177.01,
         "Stop_Loss": 169.0,
-        "Risk_%": 3.92,
-        "R_Ratio": 8.0,
-        "ADV_20": 2405357,
-        "1Min_Vol_Hurdle": 8418,
+        "Risk_%": 4.53,
+        "R_Ratio": 6.43,
+        "ADV_20": 2374099,
+        "1Min_Vol_Hurdle": 8309,
         "Execution_Archetype": "MEAN_REVERSION",
         "Category": "Liquidity Sweep",
-        "LVN_Score": 82.9,
-        "Zacks_Rank": "#3 (64d)",
-        "Earnings_Risk": "SAFE (83d)",
+        "LVN_Score": 68.2,
+        "Zacks_Rank": "#3 (66d)",
+        "Earnings_Risk": "SAFE (81d)",
         "Structural_Catalyst": "TECHNICAL MOMENTUM",
-        "Execution_Protocol": "TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.",
-        "Tactical_Target": 196.56,
+        "Execution_Protocol": "STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.",
+        "Tactical_Target": 201.04,
         "Tactical_R_Ratio": 3.0
     },
     "dashboard": {
@@ -67,30 +67,30 @@
         "qqq_above_50": false,
         "qqq_above_200": false,
         "tnx": 5.08,
-        "tnx_5d_chg": 4.7,
-        "oil": 87.55,
-        "oil_5d_chg": 4.6,
-        "pct_above_200": 52.3,
-        "pct_below_200": 47.7,
-        "momentum_count": 25,
-        "sweep_count": 1,
+        "tnx_5d_chg": 2.8,
+        "oil": 84.42,
+        "oil_5d_chg": 1.6,
+        "pct_above_200": 53.5,
+        "pct_below_200": 46.5,
+        "momentum_count": 17,
+        "sweep_count": 4,
         "warnings": [
-            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.08% (+4.7% 5d). Multiple drag active."
+            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.08% (+2.8% 5d). Multiple drag active."
         ],
         "calendar": [
-            "IN 2 DAY(S): JOBS REPORT / NFP",
-            "IN 7 DAYS: CPI INFLATION PRINT",
-            "IN 7 DAYS: FOMC RATE DECISION",
-            "IN 8 DAYS: PPI WHOLESALE INFLATION"
+            "TODAY: JOBS REPORT / NFP",
+            "IN 5 DAYS: CPI INFLATION PRINT",
+            "IN 5 DAYS: FOMC RATE DECISION",
+            "IN 6 DAYS: PPI WHOLESALE INFLATION"
         ],
         "seasonality": "DECEMBER RALLY: Turn-of-month allocations and window dressing.",
-        "days_to_opx": 16,
+        "days_to_opx": 14,
         "opx_label": "Triple/Quad Witching"
     },
     "macro_events": [
-        "IN 2 DAY(S): JOBS REPORT / NFP",
-        "IN 7 DAYS: CPI INFLATION PRINT",
-        "IN 7 DAYS: FOMC RATE DECISION",
-        "IN 8 DAYS: PPI WHOLESALE INFLATION"
+        "TODAY: JOBS REPORT / NFP",
+        "IN 5 DAYS: CPI INFLATION PRINT",
+        "IN 5 DAYS: FOMC RATE DECISION",
+        "IN 6 DAYS: PPI WHOLESALE INFLATION"
     ]
 }
