@@ -1,17 +1,17 @@
 {
     "pdf_path": "daily_market_intelligence.pdf",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "regime_code": "CONTRACTION",
     "regime_status": "RED: STRUCTURAL CONTRACTION",
     "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
     "max_exposure": "0% - 20%",
-    "pct_above_200": 53.5,
-    "primary_ticker": "WDAY",
+    "pct_above_200": 52.3,
+    "primary_ticker": "EBAY",
     "slot_tickers": [
-        "WDAY"
+        "EBAY"
     ],
     "focus_tickers": [
-        "WDAY"
+        "EBAY"
     ],
     "top_runner": {
         "ticker": "MSM",
@@ -19,37 +19,37 @@
         "rec_date": "2026-11-28",
         "entry_pivot": 109.84,
         "stop_loss": 103.43,
-        "peak_high": 120.8,
-        "latest_close": 118.29,
-        "max_gain_pct": 10.0,
-        "r_multiple": 1.7
+        "peak_high": 121.49,
+        "latest_close": 121.29,
+        "max_gain_pct": 10.6,
+        "r_multiple": 1.8
     },
     "top_br": null,
     "top_htf": null,
     "top_pp": null,
     "top_ls": {
-        "Ticker": "WDAY",
-        "Close": 176.15,
-        "Shelf_Level": 172.63,
-        "Flush_Low": 169.85,
-        "Sweep_Depth_%": 1.61,
-        "Headroom_%": 29.1,
-        "Vol_Ratio": "1.54x",
-        "Conviction_Score": 7.79,
-        "Pivot_Trigger": 177.01,
-        "Stop_Loss": 169.0,
-        "Risk_%": 4.53,
-        "R_Ratio": 6.43,
-        "ADV_20": 2374099,
-        "1Min_Vol_Hurdle": 8309,
+        "Ticker": "EBAY",
+        "Close": 108.01,
+        "Shelf_Level": 104.61,
+        "Flush_Low": 104.22,
+        "Sweep_Depth_%": 0.37,
+        "Headroom_%": 18.3,
+        "Vol_Ratio": "1.51x",
+        "Conviction_Score": 4.76,
+        "Pivot_Trigger": 109.0,
+        "Stop_Loss": 103.7,
+        "Risk_%": 4.86,
+        "R_Ratio": 3.76,
+        "ADV_20": 4661283,
+        "1Min_Vol_Hurdle": 16314,
         "Execution_Archetype": "MEAN_REVERSION",
         "Category": "Liquidity Sweep",
-        "LVN_Score": 68.2,
-        "Zacks_Rank": "#3 (66d)",
+        "LVN_Score": 49.8,
+        "Zacks_Rank": "#2 (46d)",
         "Earnings_Risk": "SAFE (81d)",
-        "Structural_Catalyst": "TECHNICAL MOMENTUM",
+        "Structural_Catalyst": "ZACKS #2 BUY",
         "Execution_Protocol": "STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.",
-        "Tactical_Target": 201.04,
+        "Tactical_Target": 124.9,
         "Tactical_R_Ratio": 3.0
     },
     "dashboard": {
@@ -58,39 +58,37 @@
         "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
         "max_exposure": "0% - 20%",
         "action_plan": "CAPITAL PRESERVATION POSTURE. Benchmarks trapped below 50 SMA / breadth compressed. Breakout failure rates peak here. Stand aside or trade small-sized liquidity sweeps only.",
-        "spy_c": 738.86,
-        "spy_above_21": true,
+        "spy_c": 728.08,
+        "spy_above_21": false,
         "spy_above_50": false,
-        "spy_above_200": true,
-        "qqq_c": 666.26,
-        "qqq_above_21": true,
+        "spy_above_200": false,
+        "qqq_c": 654.41,
+        "qqq_above_21": false,
         "qqq_above_50": false,
         "qqq_above_200": false,
-        "tnx": 5.08,
-        "tnx_5d_chg": 2.8,
-        "oil": 84.42,
-        "oil_5d_chg": 1.6,
-        "pct_above_200": 53.5,
-        "pct_below_200": 46.5,
-        "momentum_count": 17,
-        "sweep_count": 4,
+        "tnx": 5.02,
+        "tnx_5d_chg": 2.0,
+        "oil": 83.15,
+        "oil_5d_chg": 0.9,
+        "pct_above_200": 52.3,
+        "pct_below_200": 47.7,
+        "momentum_count": 34,
+        "sweep_count": 1,
         "warnings": [
-            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.08% (+2.8% 5d). Multiple drag active."
+            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.02% (+2.0% 5d). Multiple drag active."
         ],
         "calendar": [
-            "TODAY: JOBS REPORT / NFP",
-            "IN 5 DAYS: CPI INFLATION PRINT",
-            "IN 5 DAYS: FOMC RATE DECISION",
-            "IN 6 DAYS: PPI WHOLESALE INFLATION"
+            "IN 4 DAYS: CPI INFLATION PRINT",
+            "IN 4 DAYS: FOMC RATE DECISION",
+            "IN 5 DAYS: PPI WHOLESALE INFLATION"
         ],
         "seasonality": "DECEMBER RALLY: Turn-of-month allocations and window dressing.",
-        "days_to_opx": 14,
+        "days_to_opx": 13,
         "opx_label": "Triple/Quad Witching"
     },
     "macro_events": [
-        "TODAY: JOBS REPORT / NFP",
-        "IN 5 DAYS: CPI INFLATION PRINT",
-        "IN 5 DAYS: FOMC RATE DECISION",
-        "IN 6 DAYS: PPI WHOLESALE INFLATION"
+        "IN 4 DAYS: CPI INFLATION PRINT",
+        "IN 4 DAYS: FOMC RATE DECISION",
+        "IN 5 DAYS: PPI WHOLESALE INFLATION"
     ]
 }
