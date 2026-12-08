@@ -2385,7 +2385,7 @@
   },
   "CSL": {
     "sector": "Industrials",
-    "industry": "Industrial Conglomerates"
+    "industry": "Building Products[5]"
   },
   "CTRE": {
     "sector": "Real Estate",
@@ -3121,7 +3121,7 @@
   },
   "PINS": {
     "sector": "Communication Services",
-    "industry": "Interactive Home Entertainment"
+    "industry": "Interactive Media & Services[26]"
   },
   "PK": {
     "sector": "Real Estate",
@@ -5208,8 +5208,8 @@
     "industry": "Oil & Gas Refining & Marketing"
   },
   "PAYC": {
-    "sector": "Technology",
-    "industry": "Software"
+    "sector": "Industrials",
+    "industry": "Human Resource & Employment Services[25]"
   },
   "PAYO": {
     "sector": "Financials",
@@ -6168,5 +6168,17 @@
   "CHYM": {
     "sector": "Financials",
     "industry": "Consumer Finance"
+  },
+  "RKT": {
+    "sector": "Financials",
+    "industry": "Commercial & Residential Mortgage Finance"
+  },
+  "RIG": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Drilling[29]"
+  },
+  "TXCP[35]": {
+    "sector": "Financials",
+    "industry": "Regional Banks"
   }
 }
