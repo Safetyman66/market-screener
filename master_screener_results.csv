@@ -1,39 +1,38 @@
-Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Headroom_%,Ext_10EMA_%,Above_200EMA_%,Vol_Pocket_Ratio,Shelf_Level,Flush_Low,Sweep_Depth_%,valid,category,trigger,stop,daily_atr
-SMTC,Alpha Flag,101.16,114.885,,97.22,15.38,,10.93,94.4,,,,,,,,12924,,,,,,,,,,,,,True,7.0,114.885,97.22,8.25
-P,Alpha Flag,108.2,120.5799,,103.81,13.91,,10.82,83.5,,,,,,,,14185,,,,,,,,,,,,,True,7.0,120.5799,103.81,7.76
-SARO,Base-Reset,29.29,30.08,34.48,28.98,3.66,4.85,7.45,67.0,2.7,17.7,12.5,0.775,3.16x,False,4089006.0,14311,BREAKOUT,#1 (New),SAFE (79d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,,,,,,,
-WWD,Base-Reset,354.11,373.69,450.92,352.51,5.67,4.82,6.58,89.8,5.53,27.3,3.5,2.416,2.84x,False,916686.0,3208,BREAKOUT,#2 (18d),SAFE (55d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,,,
-ATI,Base-Reset,197.75,205.62,243.57,194.86,5.23,4.43,6.01,84.3,3.98,23.2,14.2,-2.211,2.76x,False,1612151.0,5642,BREAKOUT,#2 (7d),SAFE (56d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-SOLS,Base-Reset,71.11,73.36,90.8,69.06,5.86,4.72,4.04,60.7,3.16,27.7,10.5,1.249,1.9x,False,1929238.0,6752,BREAKOUT,#2 (24d),SAFE (64d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-KEX,Base-Reset,134.41,139.31,157.69,134.03,3.79,4.57,3.69,47.6,3.65,17.3,2.1,-1.049,2.3x,False,500360.0,1751,BREAKOUT,#2 (36d),SAFE (51d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-GE,Base-Reset,332.61,341.97,388.84,328.58,3.92,4.32,3.64,45.7,2.81,16.9,3.2,-0.004,2.1x,False,3885706.0,13599,BREAKOUT,#2 (57d),SAFE (44d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-MIDD,Base-Reset,133.4,137.94,180.13,132.86,3.68,9.51,3.47,25.0,3.4,35.0,2.1,3.708,2.07x,False,478157.0,1673,BREAKOUT,#2 (7d),SAFE (79d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-LMT,Base-Reset,618.24,628.76,692.0,607.0,3.46,3.45,3.09,66.7,1.7,11.9,11.0,7.504,2.65x,False,1141685.0,3995,BREAKOUT,#2 (35d),SAFE (49d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-ENSG,Base-Reset,192.84,195.11,218.0,184.65,5.36,2.43,2.99,92.5,1.18,13.0,7.9,1.983,2.82x,False,305351.0,1068,BREAKOUT,#2 (53d),SAFE (58d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-RTX,Base-Reset,203.16,209.77,226.88,202.03,3.69,3.16,2.89,40.8,3.25,11.7,5.2,0.093,2.04x,False,4149517.0,14523,BREAKOUT,#1 (22d),SAFE (49d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-GD,Base-Reset,372.52,382.46,400.0,371.09,2.97,2.48,2.81,50.3,2.67,7.4,5.0,1.054,2.02x,False,963182.0,3371,BREAKOUT,#2 (21d),SAFE (50d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-PH,Base-Reset,948.06,969.48,1099.94,929.74,4.1,3.91,2.59,32.8,2.26,16.0,1.7,-6.423,2.5x,False,621042.0,2173,BREAKOUT,#2 (New),SAFE (51d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-RS,Base-Reset,417.33,430.42,454.93,417.13,3.09,2.92,1.58,36.9,3.14,9.0,8.7,-0.641,3.4x,False,307692.0,1076,BREAKOUT,#1 (56d),SAFE (71d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-GRMN,Base-Reset,286.69,297.5,314.28,283.48,4.71,2.04,1.53,40.8,3.77,9.6,8.0,-1.486,2.62x,False,646695.0,2263,BREAKOUT,#2 (7d),SAFE (71d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,
-AZO,EMA Reclaim,3237.06,3237.06,,3134.2,3.18,,10.97,98.1,,,,,,,,731,,,,,,,,,,,,,True,6.0,3237.06,3134.2,82.29
-VEEV,EMA Reclaim,280.92,280.92,,266.3,5.2,,10.96,97.3,,,,,,,,5842,,,,,,,,,,,,,True,6.0,280.92,266.3,11.7
-HL,EMA Reclaim,13.12,13.12,,12.67,3.43,,10.96,97.2,,,,,,,,126043,,,,,,,,,,,,,True,6.0,13.12,12.67,0.58
-CHTR,EMA Reclaim,160.02,160.02,,150.45,5.98,,10.94,95.3,,,,,,,,11884,,,,,,,,,,,,,True,6.0,160.02,150.45,7.66
-MAT,EMA Reclaim,14.78,14.78,,14.11,4.53,,10.94,95.3,,,,,,,,26806,,,,,,,,,,,,,True,6.0,14.78,14.11,0.54
-ULTA,EMA Reclaim,654.76,654.76,,635.04,3.01,,10.91,92.2,,,,,,,,1853,,,,,,,,,,,,,True,6.0,654.76,635.04,21.14
-BAH,EMA Reclaim,105.71,105.71,,101.59,3.9,,10.89,89.9,,,,,,,,7856,,,,,,,,,,,,,True,6.0,105.71,101.59,3.3
-XPO,EMA Reclaim,197.43,197.43,,187.67,4.94,,10.87,87.7,,,,,,,,4455,,,,,,,,,,,,,True,6.0,197.43,187.67,7.81
-FFIV,EMA Reclaim,395.88,395.88,,374.75,5.34,,10.87,88.0,,,,,,,,3624,,,,,,,,,,,,,True,6.0,395.88,374.75,16.9
-CCK,EMA Reclaim,124.46,124.46,,121.91,2.05,,10.87,88.1,,,,,,,,3017,,,,,,,,,,,,,True,6.0,124.46,121.91,2.82
-FTNT,EMA Reclaim,168.39,168.39,,158.72,5.74,,10.84,85.3,,,,,,,,20387,,,,,,,,,,,,,True,6.0,168.39,158.72,7.74
-ATI,EMA Reclaim,197.75,197.75,,187.21,5.33,,10.83,84.3,,,,,,,,6329,,,,,,,,,,,,,True,6.0,197.75,187.21,8.43
-F,EMA Reclaim,12.11,12.11,,11.63,3.96,,10.8,81.0,,,,,,,,180023,,,,,,,,,,,,,True,6.0,12.11,11.63,0.38
-LSCC,EMA Reclaim,139.93,139.93,,128.28,8.33,,10.79,80.0,,,,,,,,10875,,,,,,,,,,,,,True,6.0,139.93,128.28,9.32
-DOCU,EMA Reclaim,87.96,87.96,,83.15,5.47,,10.78,78.6,,,,,,,,10534,,,,,,,,,,,,,True,6.0,87.96,83.15,3.85
-DBX,EMA Reclaim,38.01,38.01,,36.26,4.6,,10.77,78.2,,,,,,,,17934,,,,,,,,,,,,,True,6.0,38.01,36.26,1.4
-GPC,EMA Reclaim,124.66,124.66,,119.81,3.89,,10.66,66.6,,,,,,,,3759,,,,,,,,,,,,,True,6.0,124.66,119.81,3.88
-CMCSA,EMA Reclaim,25.16,25.16,,24.36,3.18,,10.58,58.7,,,,,,,,114817,,,,,,,,,,,,,True,6.0,25.16,24.36,0.66
-SAIC,EMA Reclaim,167.0,167.0,,159.42,4.54,,10.52,52.8,,,,,,,,1807,,,,,,,,,,,,,True,6.0,167.0,159.42,6.07
-EBAY,Liquidity Sweep,109.52,109.97,,103.7,5.7,2.92,4.7,89.1,,,,,1.5x,,4713423.0,16496,MEAN_REVERSION,#2 (49d),SAFE (78d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,16.6,,,,104.61,104.22,0.37,,,,,
-SOLV,Pocket Pivot,87.98,88.16,,86.24,2.18,3.22,5.14,95.8,,,,,,,991754.0,3471,BREAKOUT,#2 (New),SAFE (79d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,7.0,1.7,6.8,1.16x,,,,,,,,
-BDX,Pocket Pivot,219.91,221.1,,213.86,3.27,2.51,4.36,92.7,,,,,,,1788621.0,6260,BREAKOUT,#3 (New),SAFE (63d),TECHNICAL MOMENTUM,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,1.3,1.4,19.4,1.21x,,,,,,,,
+Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,valid,category,trigger,stop,daily_atr
+PLTR,Alpha Flag,184.42,187.02,,174.47,6.71,,10.92,92.9,,,,,,,,88662,,,,,,True,7.0,187.02,174.47,7.96
+P,Alpha Flag,112.43,120.5799,,103.81,13.91,,10.9,91.5,,,,,,,,13977,,,,,,True,7.0,120.5799,103.81,7.6
+DOCN,Alpha Flag,78.89,88.0,,74.47,15.38,,10.83,84.2,,,,,,,,11893,,,,,,True,7.0,88.0,74.47,5.73
+SARO,Base-Reset,29.39,30.08,34.48,28.75,4.42,3.92,4.7,71.1,2.35,17.3,12.6,0.775,2.11x,False,3957715.0,13852,BREAKOUT,#2 (New),SAFE (78d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+ATI,Base-Reset,203.75,205.77,243.57,194.86,5.3,3.69,4.29,93.8,0.99,19.5,17.4,-2.211,1.84x,False,1635548.0,5724,BREAKOUT,#2 (8d),SAFE (55d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+WWD,Base-Reset,358.96,373.69,450.92,349.7,6.42,3.99,4.0,66.8,4.1,25.6,4.9,2.416,1.89x,False,904848.0,3166,BREAKOUT,#2 (19d),SAFE (54d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,
+SOLS,Base-Reset,71.12,73.36,90.8,70.07,4.48,6.17,3.67,56.9,3.15,27.7,10.4,1.249,1.26x,False,1832931.0,6415,BREAKOUT,#2 (25d),SAFE (63d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+LMT,Base-Reset,623.01,628.76,692.0,613.29,2.46,4.5,3.16,81.6,0.92,11.1,11.7,7.504,1.77x,False,1114939.0,3902,BREAKOUT,#2 (36d),SAFE (48d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+XPO,Base-Reset,199.29,201.58,232.05,192.35,4.58,3.59,3.12,92.4,1.15,16.4,6.7,0.103,1.68x,False,1046477.0,3662,BREAKOUT,#2 (22d),SAFE (57d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+EAT,Base-Reset,214.05,225.32,254.99,211.11,6.31,3.03,2.75,73.4,5.27,19.1,14.2,-1.681,1.36x,False,931891.0,3261,BREAKOUT,#2 (New),SAFE (49d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+KEX,Base-Reset,132.78,139.31,157.69,131.53,5.58,3.36,2.74,72.4,4.92,18.8,0.9,-1.049,1.53x,False,471961.0,1651,BREAKOUT,#2 (37d),SAFE (50d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+ENSG,Base-Reset,193.6,196.45,218.0,188.6,4.0,3.15,2.68,85.9,1.47,12.6,8.3,1.983,1.88x,False,313097.0,1095,BREAKOUT,#2 (54d),SAFE (57d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+RTX,Base-Reset,203.59,209.77,226.88,201.34,4.02,2.85,2.34,52.1,3.04,11.4,5.3,0.093,1.36x,False,4080711.0,14282,BREAKOUT,#1 (23d),SAFE (48d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+PH,Base-Reset,945.82,969.48,1099.94,929.74,4.1,3.98,2.0,31.6,2.5,16.3,1.4,-6.423,1.67x,False,607026.0,2124,BREAKOUT,#2 (1d),SAFE (50d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+GE,Base-Reset,334.71,341.97,388.84,324.41,5.13,3.15,1.98,34.6,2.17,16.2,3.7,-0.004,1.4x,False,3858044.0,13503,BREAKOUT,#2 (58d),SAFE (43d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,
+IBM,EMA Reclaim,286.19,286.19,,274.81,3.98,,10.99,100.0,,,,,,,,20694,,,,,,True,6.0,286.19,274.81,9.1
+PAYC,EMA Reclaim,261.98,261.98,,251.77,3.9,,10.99,99.7,,,,,,,,3140,,,,,,True,6.0,261.98,251.77,8.17
+APP,EMA Reclaim,433.38,433.38,,400.94,7.49,,10.99,100.0,,,,,,,,20439,,,,,,True,6.0,433.38,400.94,25.95
+CMCSA,EMA Reclaim,27.31,27.31,,26.42,3.26,,10.99,100.0,,,,,,,,116477,,,,,,True,6.0,27.31,26.42,0.71
+FTNT,EMA Reclaim,184.56,184.555,,173.82,5.82,,10.98,99.0,,,,,,,,20987,,,,,,True,6.0,184.555,173.82,8.59
+VRSK,EMA Reclaim,210.9,210.9,,203.65,3.44,,10.97,98.0,,,,,,,,5157,,,,,,True,6.0,210.9,203.65,5.8
+AXON,EMA Reclaim,397.42,397.42,,371.85,6.43,,10.97,98.3,,,,,,,,5420,,,,,,True,6.0,397.42,371.85,20.45
+AKAM,EMA Reclaim,113.62,113.62,,107.29,5.57,,10.96,96.5,,,,,,,,23915,,,,,,True,6.0,113.62,107.29,5.07
+BR,EMA Reclaim,196.54,196.54,,190.59,3.03,,10.96,97.1,,,,,,,,3916,,,,,,True,6.0,196.54,190.59,4.76
+FFIV,EMA Reclaim,412.53,412.53,,389.16,5.67,,10.94,94.9,,,,,,,,3751,,,,,,True,6.0,412.53,389.16,18.69
+LDOS,EMA Reclaim,142.33,142.33,,136.58,4.04,,10.9,90.5,,,,,,,,4246,,,,,,True,6.0,142.33,136.58,4.6
+CHTR,EMA Reclaim,178.39,178.39,,167.82,5.93,,10.89,90.3,,,,,,,,12112,,,,,,True,6.0,178.39,167.82,8.46
+RRX,EMA Reclaim,170.86,170.86,,161.27,5.61,,10.88,89.5,,,,,,,,4477,,,,,,True,6.0,170.86,161.27,7.67
+PANW,EMA Reclaim,471.11,471.11,,441.71,6.24,,10.87,87.8,,,,,,,,27688,,,,,,True,6.0,471.11,441.71,23.52
+CSCO,EMA Reclaim,117.01,117.01,,112.22,4.09,,10.85,86.1,,,,,,,,77912,,,,,,True,6.0,117.01,112.22,3.83
+DOCU,EMA Reclaim,88.76,88.76,,83.92,5.45,,10.85,85.6,,,,,,,,10614,,,,,,True,6.0,88.76,83.92,3.87
+OC,EMA Reclaim,131.22,131.22,,124.68,4.98,,10.83,84.3,,,,,,,,4571,,,,,,True,6.0,131.22,124.68,5.23
+BAH,EMA Reclaim,109.2,109.2,,104.84,3.99,,10.81,81.8,,,,,,,,8127,,,,,,True,6.0,109.2,104.84,3.49
+DDOG,EMA Reclaim,188.88,188.88,,175.04,7.33,,10.8,80.6,,,,,,,,16354,,,,,,True,6.0,188.88,175.04,11.07
+ULTA,EMA Reclaim,662.44,662.44,,644.05,2.78,,10.71,71.9,,,,,,,,1875,,,,,,True,6.0,662.44,644.05,21.34
+HL,EMA Reclaim,13.01,13.01,,12.67,2.61,,10.64,64.7,,,,,,,,127588,,,,,,True,6.0,13.01,12.67,0.57
+T,EMA Reclaim,22.89,22.89,,22.18,3.1,,10.44,44.9,,,,,,,,186595,,,,,,True,6.0,22.89,22.18,0.57

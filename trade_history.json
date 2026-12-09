@@ -1,341 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "ticker": "ENSG",
-    "category": "Base-Reset",
-    "pivot": 189.0,
-    "stop": 177.82,
-    "r_ratio": 3.68
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ISRG",
-    "category": "Base-Reset",
-    "pivot": 453.6,
-    "stop": 431.19,
-    "r_ratio": 7.74
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 204.21,
-    "stop": 197.75,
-    "r_ratio": 3.76
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "STLD",
-    "category": "Base-Reset",
-    "pivot": 259.24,
-    "stop": 246.23,
-    "r_ratio": 2.91
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UNH",
-    "category": "Base-Reset",
-    "pivot": 416.19,
-    "stop": 394.11,
-    "r_ratio": 2.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "VNOM",
-    "category": "Base-Reset",
-    "pivot": 47.75,
-    "stop": 45.59,
-    "r_ratio": 2.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ENSG",
-    "category": "Base-Reset",
-    "pivot": 189.0,
-    "stop": 177.82,
-    "r_ratio": 3.68
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ISRG",
-    "category": "Base-Reset",
-    "pivot": 453.6,
-    "stop": 431.19,
-    "r_ratio": 7.74
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 204.21,
-    "stop": 197.75,
-    "r_ratio": 3.76
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "STLD",
-    "category": "Base-Reset",
-    "pivot": 259.24,
-    "stop": 246.23,
-    "r_ratio": 2.91
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UNH",
-    "category": "Base-Reset",
-    "pivot": 416.19,
-    "stop": 394.11,
-    "r_ratio": 2.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "VNOM",
-    "category": "Base-Reset",
-    "pivot": 47.75,
-    "stop": 45.59,
-    "r_ratio": 2.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ENSG",
-    "category": "Base-Reset",
-    "pivot": 189.0,
-    "stop": 177.82,
-    "r_ratio": 3.68
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ISRG",
-    "category": "Base-Reset",
-    "pivot": 453.6,
-    "stop": 431.19,
-    "r_ratio": 7.74
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 204.21,
-    "stop": 197.75,
-    "r_ratio": 3.76
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "STLD",
-    "category": "Base-Reset",
-    "pivot": 259.24,
-    "stop": 246.23,
-    "r_ratio": 2.91
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UNH",
-    "category": "Base-Reset",
-    "pivot": 416.19,
-    "stop": 394.11,
-    "r_ratio": 2.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "VNOM",
-    "category": "Base-Reset",
-    "pivot": 47.75,
-    "stop": 45.59,
-    "r_ratio": 2.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ENSG",
-    "category": "Base-Reset",
-    "pivot": 189.0,
-    "stop": 177.82,
-    "r_ratio": 3.68
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "GEHC",
-    "category": "Base-Reset",
-    "pivot": 80.34,
-    "stop": 75.4,
-    "r_ratio": 2.09
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ISRG",
-    "category": "Base-Reset",
-    "pivot": 453.6,
-    "stop": 431.19,
-    "r_ratio": 7.74
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "KEX",
-    "category": "Base-Reset",
-    "pivot": 147.98,
-    "stop": 140.07,
-    "r_ratio": 2.27
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "LMT",
-    "category": "Base-Reset",
-    "pivot": 657.0,
-    "stop": 631.04,
-    "r_ratio": 1.92
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 204.21,
-    "stop": 197.75,
-    "r_ratio": 3.76
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "STLD",
-    "category": "Base-Reset",
-    "pivot": 259.24,
-    "stop": 246.23,
-    "r_ratio": 2.91
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UNH",
-    "category": "Base-Reset",
-    "pivot": 416.19,
-    "stop": 394.11,
-    "r_ratio": 2.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "TXN",
-    "category": "Base-Reset",
-    "pivot": 313.07,
-    "stop": 294.7,
-    "r_ratio": 1.81
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "VNOM",
-    "category": "Base-Reset",
-    "pivot": 47.75,
-    "stop": 45.59,
-    "r_ratio": 2.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "DCI",
-    "category": "Liquidity Sweep",
-    "pivot": 86.29,
-    "stop": 82.09,
-    "r_ratio": 6.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "GNTX",
-    "category": "Liquidity Sweep",
-    "pivot": 20.6,
-    "stop": 19.65,
-    "r_ratio": 6.24
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "JBHT",
-    "category": "Liquidity Sweep",
-    "pivot": 225.79,
-    "stop": 216.35,
-    "r_ratio": 8.12
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "T",
-    "category": "Liquidity Sweep",
-    "pivot": 21.59,
-    "stop": 20.42,
-    "r_ratio": 6.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UBER",
-    "category": "Liquidity Sweep",
-    "pivot": 67.47,
-    "stop": 63.72,
-    "r_ratio": 9.07
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ENSG",
-    "category": "Base-Reset",
-    "pivot": 189.0,
-    "stop": 177.82,
-    "r_ratio": 3.68
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "GEHC",
-    "category": "Base-Reset",
-    "pivot": 80.34,
-    "stop": 75.4,
-    "r_ratio": 2.09
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "ISRG",
-    "category": "Base-Reset",
-    "pivot": 453.6,
-    "stop": 431.19,
-    "r_ratio": 7.74
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "KEX",
-    "category": "Base-Reset",
-    "pivot": 147.98,
-    "stop": 140.07,
-    "r_ratio": 2.27
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 204.21,
-    "stop": 197.75,
-    "r_ratio": 3.76
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "STLD",
-    "category": "Base-Reset",
-    "pivot": 259.24,
-    "stop": 246.23,
-    "r_ratio": 2.91
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "UNH",
-    "category": "Base-Reset",
-    "pivot": 416.19,
-    "stop": 394.11,
-    "r_ratio": 2.88
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "VNOM",
-    "category": "Base-Reset",
-    "pivot": 47.75,
-    "stop": 45.59,
-    "r_ratio": 2.62
-  },
-  {
-    "date": "2026-11-03",
-    "ticker": "DCI",
-    "category": "Liquidity Sweep",
-    "pivot": 86.29,
-    "stop": 82.09,
-    "r_ratio": 6.62
-  },
-  {
     "date": "2026-11-04",
     "ticker": "BBWI",
     "category": "Base-Reset",
@@ -2078,5 +1742,101 @@
     "pivot": 109.97,
     "stop": 103.7,
     "r_ratio": 2.92
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "ATI",
+    "category": "Base-Reset",
+    "pivot": 205.77,
+    "stop": 194.86,
+    "r_ratio": 3.69
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "KEX",
+    "category": "Base-Reset",
+    "pivot": 139.31,
+    "stop": 131.53,
+    "r_ratio": 3.36
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "SOLS",
+    "category": "Base-Reset",
+    "pivot": 73.36,
+    "stop": 70.07,
+    "r_ratio": 6.17
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "RTX",
+    "category": "Base-Reset",
+    "pivot": 209.77,
+    "stop": 201.34,
+    "r_ratio": 2.85
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "PH",
+    "category": "Base-Reset",
+    "pivot": 969.48,
+    "stop": 929.74,
+    "r_ratio": 3.98
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "LMT",
+    "category": "Base-Reset",
+    "pivot": 628.76,
+    "stop": 613.29,
+    "r_ratio": 4.5
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "ENSG",
+    "category": "Base-Reset",
+    "pivot": 196.45,
+    "stop": 188.6,
+    "r_ratio": 3.15
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "XPO",
+    "category": "Base-Reset",
+    "pivot": 201.58,
+    "stop": 192.35,
+    "r_ratio": 3.59
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "SARO",
+    "category": "Base-Reset",
+    "pivot": 30.08,
+    "stop": 28.75,
+    "r_ratio": 3.92
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "GE",
+    "category": "Base-Reset",
+    "pivot": 341.97,
+    "stop": 324.41,
+    "r_ratio": 3.15
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "WWD",
+    "category": "Base-Reset",
+    "pivot": 373.69,
+    "stop": 349.7,
+    "r_ratio": 3.99
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "EAT",
+    "category": "Base-Reset",
+    "pivot": 225.32,
+    "stop": 211.11,
+    "r_ratio": 3.03
   }
 ]
