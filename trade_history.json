@@ -1,77 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "ticker": "BAH",
-    "category": "Base-Reset",
-    "pivot": 90.18,
-    "stop": 85.05,
-    "r_ratio": 4.14
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "H",
-    "category": "Base-Reset",
-    "pivot": 190.63,
-    "stop": 184.14,
-    "r_ratio": 2.58
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "RTX",
-    "category": "Base-Reset",
-    "pivot": 205.62,
-    "stop": 194.91,
-    "r_ratio": 2.75
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "AAPL",
-    "category": "Pocket Pivot",
-    "pivot": 354.5,
-    "stop": 340.99,
-    "r_ratio": 2.55
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "CHE",
-    "category": "Pocket Pivot",
-    "pivot": 550.31,
-    "stop": 523.15,
-    "r_ratio": 2.45
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "EMR",
-    "category": "Pocket Pivot",
-    "pivot": 172.0,
-    "stop": 163.23,
-    "r_ratio": 2.37
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "FAST",
-    "category": "Pocket Pivot",
-    "pivot": 53.86,
-    "stop": 51.76,
-    "r_ratio": 2.28
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "MSA",
-    "category": "Liquidity Sweep",
-    "pivot": 179.99,
-    "stop": 169.78,
-    "r_ratio": 3.11
-  },
-  {
-    "date": "2026-11-05",
-    "ticker": "MUSA",
-    "category": "Liquidity Sweep",
-    "pivot": 508.53,
-    "stop": 480.05,
-    "r_ratio": 4.75
-  },
-  {
     "date": "2026-11-06",
     "ticker": "GATX",
     "category": "Base-Reset",
@@ -1814,5 +1742,45 @@
     "pivot": 130.46,
     "stop": 123.75,
     "r_ratio": 3.83
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "ENSG",
+    "category": "Base-Reset",
+    "pivot": 196.45,
+    "stop": 189.1,
+    "r_ratio": 3.49
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "ATI",
+    "category": "Base-Reset",
+    "pivot": 210.55,
+    "stop": 197.07,
+    "r_ratio": 3.44
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "WWD",
+    "category": "Base-Reset",
+    "pivot": 372.0,
+    "stop": 349.7,
+    "r_ratio": 4.7
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "FCN",
+    "category": "Momentum Flag",
+    "pivot": 217.72,
+    "stop": 210.85,
+    "r_ratio": 5.7
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "WST",
+    "category": "Liquidity Sweep",
+    "pivot": 366.6,
+    "stop": 354.17,
+    "r_ratio": 5.92
   }
 ]

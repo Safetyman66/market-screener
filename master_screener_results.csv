@@ -1,43 +1,20 @@
-Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Headroom_%,Ext_10EMA_%,Above_200EMA_%,Vol_Pocket_Ratio,valid,category,trigger,stop,daily_atr
-PLTR,Alpha Flag,188.41,189.35,,178.22,5.88,,10.99,100.0,,,,,,,,88843,,,,,,,,,,True,7.0,189.35,178.22,8.15
-LITE,Alpha Flag,582.62,635.16,,533.72,15.97,,10.99,100.0,,,,,,,,20656,,,,,,,,,,True,7.0,635.16,533.72,39.12
-DOCN,Alpha Flag,80.69,88.0,,74.47,15.38,,10.98,98.8,,,,,,,,11851,,,,,,,,,,True,7.0,88.0,74.47,5.68
-WDC,Alpha Flag,315.12,344.8,,290.51,15.75,,10.95,96.3,,,,,,,,32538,,,,,,,,,,True,7.0,344.8,290.51,19.69
-FORM,Alpha Flag,78.0,88.565,,74.11,16.32,,10.93,93.6,,,,,,,,6740,,,,,,,,,,True,7.0,88.565,74.11,5.28
-GLW,Alpha Flag,108.51,122.2,,104.5,14.48,,10.93,94.3,,,,,,,,35242,,,,,,,,,,True,7.0,122.2,104.5,5.92
-INTC,Alpha Flag,57.55,63.92,,54.08,15.39,,10.92,93.3,,,,,,,,470247,,,,,,,,,,True,7.0,63.92,54.08,3.42
-SMTC,Alpha Flag,104.05,114.885,,97.22,15.38,,10.84,85.0,,,,,,,,12678,,,,,,,,,,True,7.0,114.885,97.22,7.89
-ALGM,Alpha Flag,30.04,33.97,,28.47,16.19,,10.82,83.4,,,,,,,,11621,,,,,,,,,,True,7.0,33.97,28.47,1.77
-MTSI,Alpha Flag,229.32,252.035,,210.02,16.67,,10.79,80.1,,,,,,,,6604,,,,,,,,,,True,7.0,252.035,210.02,15.44
-P,Alpha Flag,113.28,120.5799,,104.11,13.66,,10.77,78.0,,,,,,,,13807,,,,,,,,,,True,7.0,120.5799,104.11,7.34
-MPWR,Alpha Flag,1357.8,1464.0,,1283.3,12.34,,10.76,76.8,,,,,,,,3575,,,,,,,,,,True,7.0,1464.0,1283.3,80.31
-ANF,Alpha Flag,174.53,193.48,,173.01,10.58,,10.75,76.3,,,,,,,,4913,,,,,,,,,,True,7.0,193.48,173.01,9.57
-SARO,Base-Reset,29.62,30.08,34.48,28.75,4.42,3.71,4.3,100.0,1.55,16.4,13.3,0.775,1.58x,False,3941068.0,13793,BREAKOUT,#2 (1d),SAFE (77d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-WWD,Base-Reset,368.72,373.69,450.92,349.7,6.42,3.47,2.87,54.3,1.35,22.3,7.6,2.416,1.42x,False,889178.0,3112,BREAKOUT,#2 (20d),SAFE (53d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,
-SOLS,Base-Reset,71.67,73.36,90.8,70.07,4.48,5.95,2.6,34.6,2.36,26.7,11.2,1.249,0.95x,False,1764650.0,6176,BREAKOUT,#2 (26d),SAFE (62d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-PH,Base-Reset,965.9,969.48,1099.94,929.74,4.1,3.39,2.43,79.4,0.37,13.9,3.5,-6.423,1.25x,False,592284.0,2072,BREAKOUT,#2 (2d),SAFE (49d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-XPO,Base-Reset,203.22,204.39,232.05,192.35,5.89,2.41,2.08,72.1,0.58,14.2,8.6,0.103,1.26x,False,1051976.0,3681,BREAKOUT,#2 (23d),SAFE (56d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-KEX,Base-Reset,133.38,139.31,157.69,130.88,6.05,3.01,2.03,58.3,4.45,18.2,1.3,-1.049,1.15x,False,439774.0,1539,BREAKOUT,#2 (38d),SAFE (49d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-LMT,Base-Reset,621.81,628.76,692.0,613.29,2.46,4.59,1.95,37.3,1.12,11.3,11.3,7.504,1.33x,False,1112413.0,3893,BREAKOUT,#2 (37d),SAFE (47d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-RTX,Base-Reset,205.62,209.77,226.88,201.34,4.02,2.57,1.67,39.1,2.02,10.3,6.2,0.093,1.02x,False,3997279.0,13990,BREAKOUT,#1 (24d),SAFE (47d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-ENSG,Base-Reset,192.84,196.45,218.0,191.37,2.59,5.05,1.34,9.1,1.87,13.0,7.8,1.983,1.41x,False,324385.0,1135,BREAKOUT,#2 (55d),SAFE (56d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,
-SNPS,EMA Reclaim,457.33,457.33,,435.31,4.81,,10.99,100.0,,,,,,,,8551,,,,,,,,,,True,6.0,457.33,435.31,17.62
-ABNB,EMA Reclaim,189.58,189.58,,182.89,3.53,,10.99,100.0,,,,,,,,16985,,,,,,,,,,True,6.0,189.58,182.89,5.35
-AVAV,EMA Reclaim,140.05,140.05,,130.66,6.7,,10.99,100.0,,,,,,,,5868,,,,,,,,,,True,6.0,140.05,130.66,7.51
-MU,EMA Reclaim,739.08,739.08,,676.11,8.52,,10.99,100.0,,,,,,,,125707,,,,,,,,,,True,6.0,739.08,676.11,50.38
-OLLI,EMA Reclaim,96.43,96.43,,90.8,5.84,,10.98,98.8,,,,,,,,6243,,,,,,,,,,True,6.0,96.43,90.8,4.5
-TKR,EMA Reclaim,110.11,110.11,,106.14,3.61,,10.95,96.2,,,,,,,,3380,,,,,,,,,,True,6.0,110.11,106.14,3.17
-LSCC,EMA Reclaim,139.43,139.43,,127.61,8.48,,10.91,92.3,,,,,,,,11310,,,,,,,,,,True,6.0,139.43,127.61,9.45
-CHWY,EMA Reclaim,26.38,26.38,,25.22,4.4,,10.89,90.3,,,,,,,,31478,,,,,,,,,,True,6.0,26.38,25.22,0.93
-TDG,EMA Reclaim,1277.99,1277.99,,1236.77,3.23,,10.87,87.7,,,,,,,,1415,,,,,,,,,,True,6.0,1277.99,1236.77,32.98
-FFIV,EMA Reclaim,401.31,401.31,,377.76,5.87,,10.84,85.3,,,,,,,,3815,,,,,,,,,,True,6.0,401.31,377.76,18.84
-OC,EMA Reclaim,136.99,136.99,,130.53,4.72,,10.79,79.7,,,,,,,,4712,,,,,,,,,,True,6.0,136.99,130.53,5.17
-AAON,EMA Reclaim,89.95,89.95,,84.37,6.2,,10.76,76.6,,,,,,,,5051,,,,,,,,,,True,6.0,89.95,84.37,4.46
-ASH,EMA Reclaim,72.74,72.74,,71.52,1.68,,10.72,73.4,,,,,,,,3584,,,,,,,,,,True,6.0,72.74,71.52,1.52
-VMC,EMA Reclaim,290.63,290.63,,280.97,3.32,,10.66,66.8,,,,,,,,4734,,,,,,,,,,True,6.0,290.63,280.97,7.72
-NOV,EMA Reclaim,18.58,18.58,,17.94,3.44,,10.64,65.2,,,,,,,,15013,,,,,,,,,,True,6.0,18.58,17.94,0.51
-RRX,EMA Reclaim,176.01,176.01,,166.45,5.43,,10.59,60.4,,,,,,,,4553,,,,,,,,,,True,6.0,176.01,166.45,7.64
-BR,EMA Reclaim,196.15,196.15,,190.41,2.93,,10.54,55.5,,,,,,,,3984,,,,,,,,,,True,6.0,196.15,190.41,4.59
-GPC,EMA Reclaim,126.62,126.62,,123.3,2.62,,10.45,45.7,,,,,,,,3910,,,,,,,,,,True,6.0,126.62,123.3,3.92
-CHWY,Episodic Pivot,26.38,26.38,,25.22,4.4,,10.89,90.3,,,,,,,,31478,,,,,,,,,,True,5.0,26.38,25.22,0.93
-GPC,Pocket Pivot,126.62,130.46,,123.75,5.14,3.83,4.74,45.7,,,,,,,1022713.0,3579,BREAKOUT,#3 (21d),SAFE (68d),TECHNICAL MOMENTUM,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,19.7,2.0,2.0,1.45x,,,,,
+Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,Shelf_Level,Flush_Low,Sweep_Depth_%,Headroom_%,valid,category,trigger,stop,daily_atr
+MPWR,Alpha Flag,1289.46,1464.0,,1283.3,12.34,,10.86,87.4,,,,,,,,3597,,,,,,,,,,,,,,,True,7.0,1464.0,1283.3,78.49
+P,Alpha Flag,109.08,120.5799,,103.81,13.91,,10.8,80.8,,,,,,,,13756,,,,,,,,,,,,,,,True,7.0,120.5799,103.81,6.86
+ATI,Base-Reset,199.59,210.55,243.57,197.07,6.4,3.44,3.39,96.1,5.49,22.0,14.6,-0.909,1.13x,False,1744832.0,6106,BREAKOUT,#2 (10d),SAFE (53d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
+ENSG,Base-Reset,192.82,196.45,218.0,189.1,3.74,3.49,2.58,96.2,1.88,13.1,7.7,2.192,1.07x,False,337703.0,1181,BREAKOUT,#2 (56d),Unknown/TBD,ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
+WWD,Base-Reset,351.87,372.0,450.92,349.7,5.99,4.7,2.44,87.8,5.72,28.1,2.7,3.14,0.59x,False,902192.0,3157,BREAKOUT,#2 (21d),SAFE (52d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
+BR,EMA Reclaim,194.54,194.54,,188.95,2.87,,10.99,100.0,,,,,,,,4084,,,,,,,,,,,,,,,True,6.0,194.54,188.95,4.47
+CPRT,EMA Reclaim,31.95,31.95,,30.48,4.6,,10.98,98.8,,,,,,,,45152,,,,,,,,,,,,,,,True,6.0,31.95,30.48,1.17
+ATI,EMA Reclaim,199.59,199.59,,190.48,4.56,,10.95,96.1,,,,,,,,6484,,,,,,,,,,,,,,,True,6.0,199.59,190.48,8.3
+VRSK,EMA Reclaim,211.29,211.29,,203.99,3.45,,10.95,95.7,,,,,,,,5242,,,,,,,,,,,,,,,True,6.0,211.29,203.99,5.84
+SLAB,EMA Reclaim,225.2,225.2,,223.74,0.65,,10.86,86.5,,,,,,,,1606,,,,,,,,,,,,,,,True,6.0,225.2,223.74,1.17
+HAS,EMA Reclaim,117.33,117.33,,113.16,3.55,,10.8,81.4,,,,,,,,9290,,,,,,,,,,,,,,,True,6.0,117.33,113.16,3.34
+AVAV,EMA Reclaim,139.84,139.84,,130.32,6.81,,10.79,80.4,,,,,,,,5964,,,,,,,,,,,,,,,True,6.0,139.84,130.32,7.61
+CHWY,EMA Reclaim,25.78,25.78,,24.55,4.77,,10.77,78.2,,,,,,,,32293,,,,,,,,,,,,,,,True,6.0,25.78,24.55,0.98
+IBM,EMA Reclaim,278.38,278.38,,265.94,4.47,,10.76,77.2,,,,,,,,21279,,,,,,,,,,,,,,,True,6.0,278.38,265.94,9.95
+TKO,EMA Reclaim,208.36,208.36,,200.71,3.67,,10.75,75.9,,,,,,,,4289,,,,,,,,,,,,,,,True,6.0,208.36,200.71,6.12
+PINS,EMA Reclaim,20.39,20.39,,19.5,4.36,,10.71,71.9,,,,,,,,53165,,,,,,,,,,,,,,,True,6.0,20.39,19.5,1.27
+SANM,EMA Reclaim,156.67,156.67,,148.9,4.96,,10.57,57.6,,,,,,,,3526,,,,,,,,,,,,,,,True,6.0,156.67,148.9,8.67
+WST,Liquidity Sweep,365.01,366.6,,354.17,3.39,5.92,7.31,69.4,,,,,1.33x,,796064.0,2786,MEAN_REVERSION,#1 (New),SAFE (69d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,358.99,355.95,0.85,20.1,,,,,
+FCN,Momentum Flag,211.93,217.72,,210.85,3.16,5.7,6.69,49.7,,,,,,,379434.0,1328,BREAKOUT,#2 (7d),SAFE (76d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,60.5,4.0,3.2,5.6,0.81x,,,,,,,,,
