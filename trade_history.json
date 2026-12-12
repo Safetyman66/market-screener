@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "ticker": "GATX",
-    "category": "Base-Reset",
-    "pivot": 193.29,
-    "stop": 184.22,
-    "r_ratio": 2.19
-  },
-  {
     "date": "2026-11-07",
     "ticker": "GATX",
     "category": "Base-Reset",
@@ -1782,5 +1774,61 @@
     "pivot": 366.6,
     "stop": 354.17,
     "r_ratio": 5.92
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "ENSG",
+    "category": "Base-Reset",
+    "pivot": 196.75,
+    "stop": 189.1,
+    "r_ratio": 2.86
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "GE",
+    "category": "Base-Reset",
+    "pivot": 349.15,
+    "stop": 334.7,
+    "r_ratio": 2.98
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "WWD",
+    "category": "Base-Reset",
+    "pivot": 369.46,
+    "stop": 351.45,
+    "r_ratio": 4.7
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "CSCO",
+    "category": "Base-Reset",
+    "pivot": 121.24,
+    "stop": 114.66,
+    "r_ratio": 2.0
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "ATI",
+    "category": "Base-Reset",
+    "pivot": 211.99,
+    "stop": 199.0,
+    "r_ratio": 3.1
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "CHH",
+    "category": "Pocket Pivot",
+    "pivot": 126.34,
+    "stop": 121.72,
+    "r_ratio": 2.95
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "EBAY",
+    "category": "Liquidity Sweep",
+    "pivot": 106.0,
+    "stop": 100.06,
+    "r_ratio": 3.74
   }
 ]
