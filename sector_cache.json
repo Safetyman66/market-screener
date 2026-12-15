@@ -6180,5 +6180,9 @@
   "TXCP[35]": {
     "sector": "Financials",
     "industry": "Regional Banks"
+  },
+  "TXCP": {
+    "sector": "Financials",
+    "industry": "Regional Banks"
   }
 }

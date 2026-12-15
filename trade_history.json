@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "ticker": "GATX",
-    "category": "Base-Reset",
-    "pivot": 193.29,
-    "stop": 182.36,
-    "r_ratio": 2.21
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "GE",
-    "category": "Base-Reset",
-    "pivot": 333.75,
-    "stop": 312.3,
-    "r_ratio": 3.16
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "ALSN",
-    "category": "Pocket Pivot",
-    "pivot": 117.44,
-    "stop": 113.33,
-    "r_ratio": 5.07
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "ARMK",
-    "category": "Liquidity Sweep",
-    "pivot": 53.07,
-    "stop": 49.76,
-    "r_ratio": 3.08
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "CHRD",
-    "category": "Liquidity Sweep",
-    "pivot": 137.6,
-    "stop": 130.35,
-    "r_ratio": 3.26
-  },
-  {
-    "date": "2026-11-07",
-    "ticker": "MSM",
-    "category": "Liquidity Sweep",
-    "pivot": 113.54,
-    "stop": 109.74,
-    "r_ratio": 5.45
-  },
-  {
     "date": "2026-11-10",
     "ticker": "ENSG",
     "category": "Base-Reset",
@@ -1830,5 +1782,61 @@
     "pivot": 106.0,
     "stop": 100.06,
     "r_ratio": 3.74
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "GE",
+    "category": "Base-Reset",
+    "pivot": 349.15,
+    "stop": 334.7,
+    "r_ratio": 3.6
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "TDY",
+    "category": "Base-Reset",
+    "pivot": 669.67,
+    "stop": 644.87,
+    "r_ratio": 2.11
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ENSG",
+    "category": "Base-Reset",
+    "pivot": 199.33,
+    "stop": 189.1,
+    "r_ratio": 2.08
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ALSN",
+    "category": "Base-Reset",
+    "pivot": 129.99,
+    "stop": 122.86,
+    "r_ratio": 2.11
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "WWD",
+    "category": "Base-Reset",
+    "pivot": 369.46,
+    "stop": 351.45,
+    "r_ratio": 5.08
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "PSN",
+    "category": "Base-Reset",
+    "pivot": 60.91,
+    "stop": 58.53,
+    "r_ratio": 6.43
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "ATI",
+    "category": "Base-Reset",
+    "pivot": 211.99,
+    "stop": 199.0,
+    "r_ratio": 3.08
   }
 ]
