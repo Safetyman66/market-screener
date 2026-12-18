@@ -1,33 +1,27 @@
-Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,Shelf_Level,Flush_Low,Sweep_Depth_%,Headroom_%,valid,category,trigger,stop,daily_atr
-SMTC,Alpha Flag,115.51,116.37,,107.38,7.73,,10.99,100.0,,,,,,,,12140,,,,,,,,,,,,,,,True,7.0,116.37,107.38,6.51
-FN,Alpha Flag,361.38,374.04,,332.83,11.02,,10.99,100.0,,,,,,,,4139,,,,,,,,,,,,,,,True,7.0,374.04,332.83,22.84
-STRL,Alpha Flag,299.15,339.7999,,276.61,18.6,,10.98,98.6,,,,,,,,3510,,,,,,,,,,,,,,,True,7.0,339.7999,276.61,18.03
-VIAV,Alpha Flag,33.27,34.49,,30.83,10.61,,10.96,97.3,,,,,,,,21594,,,,,,,,,,,,,,,True,7.0,34.49,30.83,1.95
-MTSI,Alpha Flag,247.8,252.035,,230.49,8.55,,10.96,97.2,,,,,,,,6610,,,,,,,,,,,,,,,True,7.0,252.035,230.49,13.85
-CRS,Alpha Flag,310.01,325.8,,300.92,7.64,,10.6,60.8,,,,,,,,4177,,,,,,,,,,,,,,,True,7.0,325.8,300.92,14.68
-CHTR,Alpha Flag,172.35,184.39,,169.97,7.82,,10.57,58.2,,,,,,,,12149,,,,,,,,,,,,,,,True,7.0,184.39,169.97,8.19
-ATI,Base-Reset,204.17,211.99,243.57,202.5,4.48,4.31,4.54,44.2,3.83,19.3,16.3,-0.566,1.69x,False,1847387.0,6465,BREAKOUT,#2 (16d),SAFE (47d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-RBC,Base-Reset,520.31,524.72,667.69,504.75,3.81,7.44,4.16,85.8,0.85,28.3,1.2,1.449,0.85x,False,254641.0,891,BREAKOUT,#2 (16d),SAFE (49d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-SARO,Base-Reset,28.65,29.86,34.48,28.52,4.49,4.53,4.12,78.3,4.22,20.3,8.9,0.809,2.32x,False,4939338.0,17287,BREAKOUT,#2 (8d),SAFE (70d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-WWD,Base-Reset,355.35,369.46,450.92,351.94,4.74,5.67,3.4,68.7,3.97,26.9,3.5,4.095,0.98x,False,918136.0,3213,BREAKOUT,#2 (27d),SAFE (46d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-ENSG,Base-Reset,189.02,199.33,218.0,187.47,5.95,2.58,2.27,63.8,5.45,15.3,5.3,2.395,1.71x,False,389169.0,1362,BREAKOUT,#2 (62d),SAFE (49d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-CHE,Base-Reset,511.16,525.0,566.58,504.97,3.82,2.84,1.31,28.2,2.71,10.8,2.9,-0.955,1.38x,False,162874.0,570,BREAKOUT,#2 (27d),SAFE (69d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,
-JBL,EMA Reclaim,287.42,287.42,,275.82,4.04,,10.99,100.0,,,,,,,,4982,,,,,,,,,,,,,,,True,6.0,287.42,275.82,9.28
-SNX,EMA Reclaim,232.69,232.69,,222.07,4.56,,10.96,97.3,,,,,,,,2635,,,,,,,,,,,,,,,True,6.0,232.69,222.07,8.5
-ORCL,EMA Reclaim,112.42,112.42,,105.9,5.8,,10.95,95.9,,,,,,,,146495,,,,,,,,,,,,,,,True,6.0,112.42,105.9,5.22
-HRB,EMA Reclaim,48.46,48.46,,46.04,4.99,,10.9,90.8,,,,,,,,7137,,,,,,,,,,,,,,,True,6.0,48.46,46.04,1.93
-FFIV,EMA Reclaim,436.95,436.95,,408.06,6.61,,10.82,83.0,,,,,,,,4179,,,,,,,,,,,,,,,True,6.0,436.95,408.06,23.11
-TRMB,EMA Reclaim,55.48,55.48,,53.82,2.99,,10.78,79.2,,,,,,,,9649,,,,,,,,,,,,,,,True,6.0,55.48,53.82,1.33
-BSX,EMA Reclaim,45.71,45.71,,44.06,3.61,,10.77,78.2,,,,,,,,65330,,,,,,,,,,,,,,,True,6.0,45.71,44.06,1.32
-OC,EMA Reclaim,129.07,129.07,,124.27,3.72,,10.74,74.8,,,,,,,,4794,,,,,,,,,,,,,,,True,6.0,129.07,124.27,5.61
-UHS,EMA Reclaim,182.75,182.75,,176.64,3.34,,10.72,72.8,,,,,,,,2631,,,,,,,,,,,,,,,True,6.0,182.75,176.64,5.25
-BR,EMA Reclaim,191.15,191.15,,186.0,2.69,,10.52,52.9,,,,,,,,4397,,,,,,,,,,,,,,,True,6.0,191.15,186.0,4.83
-JBL,Episodic Pivot,287.42,287.42,,275.82,4.04,,10.99,100.0,,,,,,,,4982,,,,,,,,,,,,,,,True,5.0,287.42,275.82,9.28
-COP,Liquidity Sweep,123.54,123.89,,121.39,2.02,12.32,13.81,74.3,,,,,1.5x,,6667337.0,23335,MEAN_REVERSION,#3 (New),SAFE (49d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,123.46,122.0,1.18,24.9,,,,,
-MPC,Liquidity Sweep,340.47,341.24,,327.36,4.07,11.08,12.34,62.9,,,,,1.27x,,2881008.0,10083,MEAN_REVERSION,#3 (New),SAFE (47d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,337.98,329.01,2.65,45.1,,,,,
-PSX,Liquidity Sweep,234.98,235.29,,225.77,4.05,6.77,8.14,68.6,,,,,1.37x,,3705648.0,12969,MEAN_REVERSION,#3 (New),SAFE (47d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,230.84,226.9,1.71,27.4,,,,,
-LECO,Liquidity Sweep,252.2,253.3,,244.47,3.49,6.57,7.71,56.9,,,,,1.38x,,321429.0,1125,MEAN_REVERSION,#3 (44d),SAFE (56d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,246.55,245.7,0.34,22.9,,,,,
-AAPL,Liquidity Sweep,326.57,328.5,,321.58,2.11,4.97,6.28,65.4,,,,,1.25x,,42926236.0,150241,MEAN_REVERSION,#3 (66d),SAFE (42d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,325.33,323.2,0.65,10.5,,,,,
-RS,Liquidity Sweep,390.12,392.68,,376.67,4.08,4.07,5.16,54.7,,,,,1.66x,,334355.0,1170,MEAN_REVERSION,#1 (65d),SAFE (62d),ZACKS #1 STRONG BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,380.38,378.56,0.48,16.6,,,,,
-BIO,Liquidity Sweep,351.15,353.7,,333.39,5.74,2.24,3.81,78.7,,,,,1.25x,,218495.0,764,MEAN_REVERSION,#2 (23d),SAFE (56d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,347.29,335.07,3.52,12.8,,,,,
-FCN,Momentum Flag,206.5,217.72,,202.87,6.82,2.64,4.0,68.2,,,,,,,371078.0,1298,BREAKOUT,#2 (13d),SAFE (70d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,60.5,8.0,6.8,6.8,0.82x,,,,,,,,,
+Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,Headroom_%,Ext_10EMA_%,Above_200EMA_%,Vol_Pocket_Ratio,Shelf_Level,Flush_Low,Sweep_Depth_%,valid,category,trigger,stop,daily_atr
+TTMI,Alpha Flag,74.09,76.98,,68.95,10.43,,10.98,99.4,,,,,,,,16594,,,,,,,,,,,,,,,,,,True,7.0,76.98,68.95,4.11
+VICR,Alpha Flag,146.65,163.7826,,135.78,17.1,,10.93,94.1,,,,,,,,3450,,,,,,,,,,,,,,,,,,True,7.0,163.7826,135.78,8.7
+SMTC,Alpha Flag,123.62,125.55,,115.78,7.78,,10.8,80.9,,,,,,,,12209,,,,,,,,,,,,,,,,,,True,7.0,125.55,115.78,6.27
+RBC,Base-Reset,528.12,528.68,667.69,513.66,2.84,9.3,5.42,100.0,0.11,26.4,2.7,4.001,1.12x,False,264396.0,925,BREAKOUT,#2 (17d),SAFE (48d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,,,,
+ATI,Base-Reset,209.6,211.99,243.57,202.5,4.48,3.62,3.24,96.3,1.14,16.2,19.2,0.758,0.94x,False,1846410.0,6462,BREAKOUT,#2 (17d),SAFE (46d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,,,,
+WWD,Base-Reset,361.25,369.46,450.92,351.94,4.74,5.23,1.67,48.7,2.27,24.8,5.2,4.642,0.7x,False,877629.0,3071,BREAKOUT,#2 (28d),SAFE (45d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,,,,,,,,,,,,
+AVGO,EMA Reclaim,389.05,389.05,,370.77,4.7,,10.99,100.0,,,,,,,,112498,,,,,,,,,,,,,,,,,,True,6.0,389.05,370.77,14.63
+MU,EMA Reclaim,859.81,859.81,,800.8,6.86,,10.99,100.0,,,,,,,,133035,,,,,,,,,,,,,,,,,,True,6.0,859.81,800.8,47.21
+SKYD,EMA Reclaim,8.45,8.45,,8.0,5.33,,10.99,100.0,,,,,,,,88829,,,,,,,,,,,,,,,,,,True,6.0,8.45,8.0,0.36
+CTAS,EMA Reclaim,225.39,225.39,,219.57,2.58,,10.96,97.1,,,,,,,,7946,,,,,,,,,,,,,,,,,,True,6.0,225.39,219.57,4.66
+APH,EMA Reclaim,77.4,77.4,,73.8,4.65,,10.96,96.5,,,,,,,,57415,,,,,,,,,,,,,,,,,,True,6.0,77.4,73.8,2.88
+JBL,EMA Reclaim,308.0,308.0,,294.85,4.27,,10.96,97.2,,,,,,,,5110,,,,,,,,,,,,,,,,,,True,6.0,308.0,294.85,10.52
+TPL,EMA Reclaim,274.58,274.58,,260.65,5.07,,10.94,94.9,,,,,,,,1967,,,,,,,,,,,,,,,,,,True,6.0,274.58,260.65,11.15
+ONTO,EMA Reclaim,194.26,194.26,,182.71,5.95,,10.93,93.9,,,,,,,,4156,,,,,,,,,,,,,,,,,,True,6.0,194.26,182.71,9.24
+TRMB,EMA Reclaim,56.38,56.385,,54.63,3.11,,10.87,88.2,,,,,,,,9946,,,,,,,,,,,,,,,,,,True,6.0,56.385,54.63,1.4
+ECHO,EMA Reclaim,99.9,99.9,,95.27,4.63,,10.85,86.2,,,,,,,,15857,,,,,,,,,,,,,,,,,,True,6.0,99.9,95.27,3.7
+IPGP,EMA Reclaim,69.12,69.12,,66.85,3.28,,10.54,55.0,,,,,,,,1561,,,,,,,,,,,,,,,,,,True,6.0,69.12,66.85,2.8
+IFF,Liquidity Sweep,79.23,79.26,,76.92,2.95,6.86,8.58,85.8,,,,,1.2x,,2123224.0,7431,MEAN_REVERSION,#3 (24d),SAFE (54d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,20.2,,,,78.3,77.31,1.26,,,,,
+EOG,Liquidity Sweep,138.6,138.64,,133.13,3.97,4.97,6.36,69.3,,,,,1.71x,,3904122.0,13664,MEAN_REVERSION,#3 (New),SAFE (67d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,19.7,,,,137.35,133.8,2.59,,,,,
+LECO,Liquidity Sweep,256.39,256.45,,244.47,4.67,4.48,6.27,89.4,,,,,1.38x,,320854.0,1122,MEAN_REVERSION,#3 (45d),SAFE (55d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,20.9,,,,246.55,245.7,0.34,,,,,
+COP,Liquidity Sweep,127.07,127.36,,121.39,4.69,4.57,6.11,77.1,,,,,1.13x,,6571783.0,23001,MEAN_REVERSION,#3 (1d),SAFE (48d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,21.4,,,,123.46,122.0,1.18,,,,,
+TTC,Liquidity Sweep,95.37,95.96,,92.14,3.98,4.08,5.79,85.5,,,,,3.25x,,879108.0,3076,MEAN_REVERSION,#3 (17d),SAFE (76d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,16.3,,,,95.19,92.6,2.72,,,,,
+AAPL,Liquidity Sweep,328.73,329.9,,321.58,2.52,3.87,5.28,70.7,,,,,1.4x,,44343348.0,155201,MEAN_REVERSION,#3 (67d),SAFE (41d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,9.8,,,,325.33,323.2,0.65,,,,,
+RS,Liquidity Sweep,395.2,396.42,,376.67,4.98,3.03,4.96,96.6,,,,,1.65x,,333280.0,1166,MEAN_REVERSION,#1 (66d),SAFE (61d),ZACKS #1 STRONG BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,15.1,,,,380.38,378.56,0.48,,,,,
+FCN,Momentum Flag,206.19,217.72,,202.66,6.92,2.6,3.89,64.3,,,,,,,360784.0,1262,BREAKOUT,#2 (14d),SAFE (69d),ZACKS #2 BUY | OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,60.5,9.0,6.9,6.9,0.81x,,,,,,,,,,,,
+AMZN,Pocket Pivot,259.43,260.3,,253.87,2.47,4.33,6.33,100.0,,,,,,,43590297.0,152566,BREAKOUT,#3 (50d),SAFE (48d),OPEX PINNING RISK,OPEX PINNING: Gamma suppression active. Expect range pinning at strike.,,,,,,10.7,1.9,3.9,0.96x,,,,,,,,
