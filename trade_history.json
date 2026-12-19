@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "ticker": "TKO",
-    "category": "Base-Reset",
-    "pivot": 201.98,
-    "stop": 192.64,
-    "r_ratio": 3.66
-  },
-  {
-    "date": "2026-11-13",
-    "ticker": "GE",
-    "category": "Base-Reset",
-    "pivot": 343.59,
-    "stop": 329.6,
-    "r_ratio": 4.3
-  },
-  {
-    "date": "2026-11-13",
-    "ticker": "IDXX",
-    "category": "Base-Reset",
-    "pivot": 712.88,
-    "stop": 680.0,
-    "r_ratio": 2.24
-  },
-  {
-    "date": "2026-11-13",
-    "ticker": "STE",
-    "category": "Base-Reset",
-    "pivot": 259.09,
-    "stop": 251.97,
-    "r_ratio": 2.3
-  },
-  {
-    "date": "2026-11-13",
-    "ticker": "TPR",
-    "category": "Base-Reset",
-    "pivot": 137.43,
-    "stop": 130.41,
-    "r_ratio": 4.75
-  },
-  {
-    "date": "2026-11-13",
-    "ticker": "NTNX",
-    "category": "Liquidity Sweep",
-    "pivot": 60.94,
-    "stop": 57.71,
-    "r_ratio": 4.68
-  },
-  {
     "date": "2026-11-14",
     "ticker": "TPR",
     "category": "Base-Reset",
@@ -1878,5 +1830,117 @@
     "pivot": 127.36,
     "stop": 121.39,
     "r_ratio": 4.57
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "RBC",
+    "category": "Base-Reset",
+    "pivot": 532.74,
+    "stop": 515.64,
+    "r_ratio": 8.39
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "ATI",
+    "category": "Base-Reset",
+    "pivot": 213.15,
+    "stop": 203.01,
+    "r_ratio": 3.13
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "WWD",
+    "category": "Base-Reset",
+    "pivot": 369.12,
+    "stop": 351.94,
+    "r_ratio": 5.12
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "HCA",
+    "category": "Pocket Pivot",
+    "pivot": 495.83,
+    "stop": 478.9,
+    "r_ratio": 3.96
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "DGX",
+    "category": "Pocket Pivot",
+    "pivot": 274.06,
+    "stop": 265.2,
+    "r_ratio": 2.57
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "RMD",
+    "category": "Pocket Pivot",
+    "pivot": 244.84,
+    "stop": 237.1,
+    "r_ratio": 4.84
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "HQY",
+    "category": "Pocket Pivot",
+    "pivot": 100.47,
+    "stop": 98.31,
+    "r_ratio": 4.95
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "EOG",
+    "category": "Liquidity Sweep",
+    "pivot": 141.7,
+    "stop": 133.13,
+    "r_ratio": 2.86
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "IFF",
+    "category": "Liquidity Sweep",
+    "pivot": 80.41,
+    "stop": 76.92,
+    "r_ratio": 4.64
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "JHX",
+    "category": "Liquidity Sweep",
+    "pivot": 24.52,
+    "stop": 23.32,
+    "r_ratio": 6.07
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "PR",
+    "category": "Liquidity Sweep",
+    "pivot": 19.74,
+    "stop": 18.51,
+    "r_ratio": 5.21
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "XOM",
+    "category": "Liquidity Sweep",
+    "pivot": 154.51,
+    "stop": 144.95,
+    "r_ratio": 3.58
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "MUSA",
+    "category": "Liquidity Sweep",
+    "pivot": 495.31,
+    "stop": 477.6,
+    "r_ratio": 8.07
+  },
+  {
+    "date": "2026-12-19",
+    "ticker": "CVX",
+    "category": "Liquidity Sweep",
+    "pivot": 201.17,
+    "stop": 189.5,
+    "r_ratio": 3.09
   }
 ]
