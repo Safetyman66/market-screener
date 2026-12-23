@@ -6184,5 +6184,9 @@
   "TXCP": {
     "sector": "Financials",
     "industry": "Regional Banks"
+  },
+  "LNG": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Storage & Transportation"
   }
 }
