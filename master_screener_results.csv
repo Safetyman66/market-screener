@@ -1,18 +1,22 @@
-Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,Headroom_%,Ext_10EMA_%,Above_200EMA_%,Vol_Pocket_Ratio,valid,category,trigger,stop,daily_atr
-BE,Alpha Flag,207.01,234.15,,192.76,17.68,,10.72,73.1,,,,,,,,63336,,,,,,,,,,,,,,,True,7.0,234.15,192.76,11.4
-ATI,Base-Reset,215.07,216.53,243.57,207.64,4.11,3.23,4.72,95.7,0.68,13.3,21.6,0.918,2.01x,False,1831235.0,6409,BREAKOUT,#2 (22d),SAFE (41d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-PWR,Base-Reset,657.25,670.05,788.75,644.85,3.76,5.32,3.52,85.8,1.95,20.0,7.5,-0.759,1.76x,False,1529254.0,5352,BREAKOUT,#1 (85d),SAFE (57d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-PH,Base-Reset,942.06,953.92,1099.94,925.01,3.03,5.53,3.23,69.9,1.26,16.8,1.0,-3.08,2.08x,False,623600.0,2182,BREAKOUT,#2 (15d),SAFE (36d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,,,,,
-XPO,Base-Reset,188.25,189.34,232.05,185.37,2.1,11.1,3.11,93.8,0.58,23.3,0.7,0.501,1.92x,False,1154933.0,4042,BREAKOUT,#2 (New),SAFE (43d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-ENSG,Base-Reset,198.76,199.82,218.0,193.76,3.03,3.19,2.82,93.0,0.53,9.7,10.2,2.601,2.34x,False,442438.0,1548,BREAKOUT,#2 (68d),SAFE (43d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-MSM,Base-Reset,118.49,120.0,133.95,115.08,4.1,3.18,2.7,90.0,1.27,13.0,4.6,-1.454,1.6x,False,860541.0,3011,BREAKOUT,#2 (New),⚠️ CAUTION (14d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,,,,,
-TXN,Base-Reset,291.86,300.34,334.03,283.85,5.49,2.63,2.31,82.7,2.91,14.4,9.0,-0.925,2.25x,False,8391502.0,29370,BREAKOUT,#2 (New),SAFE (34d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-PSN,Base-Reset,56.95,59.0,74.63,55.92,5.22,5.95,2.16,56.4,3.6,31.0,4.8,1.979,1.62x,False,1008206.0,3528,BREAKOUT,#2 (8d),SAFE (49d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-TNL,Base-Reset,78.78,80.56,86.32,78.11,3.04,3.15,1.56,36.5,2.26,9.6,9.2,1.538,2.01x,False,848443.0,2969,BREAKOUT,#2 (85d),SAFE (56d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,,,,,
-CAH,EMA Reclaim,275.4,275.4,,269.42,2.17,,10.99,100.0,,,,,,,,7350,,,,,,,,,,,,,,,True,6.0,275.4,269.42,4.79
-KBR,EMA Reclaim,37.88,37.88,,36.45,3.78,,10.95,96.2,,,,,,,,8318,,,,,,,,,,,,,,,True,6.0,37.88,36.45,1.14
-MP,EMA Reclaim,40.83,40.83,,37.55,8.03,,10.9,91.1,,,,,,,,27549,,,,,,,,,,,,,,,True,6.0,40.83,37.55,2.62
-FLEX,EMA Reclaim,84.53,84.53,,79.63,5.8,,10.87,88.4,,,,,,,,24110,,,,,,,,,,,,,,,True,6.0,84.53,79.63,3.92
-FCN,Momentum Flag,206.51,217.72,,202.66,6.92,2.6,3.88,64.0,,,,,,,342811.0,1199,BREAKOUT,#2 (19d),SAFE (64d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,60.5,12.0,6.9,6.1,0.75x,,,,,,,,,
-CR,Pocket Pivot,228.35,228.36,,219.71,3.79,2.9,4.9,100.0,,,,,,,375602.0,1314,BREAKOUT,#1 (New),SAFE (33d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,0.9,2.5,11.9,1.19x,,,,,
-TREX,Pocket Pivot,51.55,51.64,,48.3,6.47,2.6,4.6,100.0,,,,,,,1694373.0,5930,BREAKOUT,#2 (56d),SAFE (63d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,16.8,2.2,10.0,1.01x,,,,,
+Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,valid,category,trigger,stop,daily_atr
+LITE,Alpha Flag,643.99,705.3,,615.0,12.8,,10.99,100.0,,,,,,,,19873,,,,,,,,,,,True,7.0,705.3,615.0,33.64
+SMCI,Alpha Flag,27.4,27.505,,25.68,6.64,,10.99,100.0,,,,,,,,154864,,,,,,,,,,,True,7.0,27.505,25.68,1.38
+FN,Alpha Flag,354.17,402.41,,341.68,15.09,,10.99,100.0,,,,,,,,4070,,,,,,,,,,,True,7.0,402.41,341.68,20.23
+BE,Alpha Flag,217.51,234.15,,202.68,13.44,,10.99,100.0,,,,,,,,63150,,,,,,,,,,,True,7.0,234.15,202.68,11.87
+P,Alpha Flag,139.19,139.44,,132.02,5.32,,10.99,100.0,,,,,,,,12711,,,,,,,,,,,True,7.0,139.44,132.02,5.74
+DELL,Alpha Flag,360.77,387.49,,339.47,12.39,,10.99,100.0,,,,,,,,33424,,,,,,,,,,,True,7.0,387.49,339.47,17.04
+CIEN,Alpha Flag,274.38,303.25,,267.21,11.88,,10.95,96.1,,,,,,,,12498,,,,,,,,,,,True,7.0,303.25,267.21,16.08
+VIAV,Alpha Flag,34.13,37.66,,33.5,11.05,,10.94,94.8,,,,,,,,21759,,,,,,,,,,,True,7.0,37.66,33.5,1.82
+TTMI,Alpha Flag,69.48,77.25,,67.61,12.48,,10.91,92.2,,,,,,,,16432,,,,,,,,,,,True,7.0,77.25,67.61,3.66
+SANM,Alpha Flag,178.18,189.543,,173.15,8.65,,10.88,89.0,,,,,,,,3641,,,,,,,,,,,True,7.0,189.543,173.15,7.67
+SMTC,Alpha Flag,116.48,128.66,,111.04,13.7,,10.88,88.8,,,,,,,,11664,,,,,,,,,,,True,7.0,128.66,111.04,6.53
+FFIV,Alpha Flag,448.04,478.25,,436.01,8.83,,10.73,73.6,,,,,,,,4520,,,,,,,,,,,True,7.0,478.25,436.01,23.25
+ORCL,Alpha Flag,117.82,126.0,,115.61,8.25,,10.54,55.1,,,,,,,,148476,,,,,,,,,,,True,7.0,126.0,115.61,4.99
+PH,Base-Reset,954.22,954.36,1099.94,936.85,1.83,8.32,4.07,100.0,0.01,15.3,2.3,-3.08,1.56x,False,609646.0,2133,BREAKOUT,#2 (16d),SAFE (35d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,
+PWR,Base-Reset,664.85,670.05,788.75,644.85,3.76,4.96,3.29,100.0,0.78,18.6,8.7,-0.759,1.32x,False,1508343.0,5279,BREAKOUT,#1 (86d),SAFE (56d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
+MSM,Base-Reset,120.91,120.92,133.95,117.33,2.97,3.63,2.78,100.0,0.01,10.8,6.7,-1.454,1.2x,False,861426.0,3014,BREAKOUT,#2 (1d),⚠️ CAUTION (13d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,
+SHC,Base-Reset,17.59,17.61,19.85,16.94,3.8,3.38,2.73,100.0,0.11,12.8,2.9,-0.223,1.07x,False,2389134.0,8361,BREAKOUT,#2 (20d),SAFE (61d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,
+LFUS,Base-Reset,394.5,400.0,500.57,382.72,4.32,6.22,2.44,67.0,1.39,26.9,1.6,-3.767,0.95x,False,184348.0,645,BREAKOUT,#1 (2d),SAFE (34d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,,,,,
+PSN,Base-Reset,55.8,59.0,74.63,55.6,5.76,5.86,2.26,71.1,5.73,33.7,2.7,1.979,1.22x,False,1001753.0,3506,BREAKOUT,#2 (9d),SAFE (48d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
+MP,EMA Reclaim,40.08,40.08,,36.41,9.16,,10.86,87.0,,,,,,,,30952,,,,,,,,,,,True,6.0,40.08,36.41,2.94
+FCN,Momentum Flag,205.61,217.72,,202.66,6.92,2.6,3.03,21.4,,,,,,,336429.0,1177,BREAKOUT,#2 (20d),SAFE (63d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,60.5,13.0,6.9,5.5,0.71x,,,,,
