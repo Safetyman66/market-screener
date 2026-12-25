@@ -1,77 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "ticker": "GE",
-    "category": "Base-Reset",
-    "pivot": 343.59,
-    "stop": 323.28,
-    "r_ratio": 3.13
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "GATX",
-    "category": "Base-Reset",
-    "pivot": 192.46,
-    "stop": 185.34,
-    "r_ratio": 2.18
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "XPO",
-    "category": "Base-Reset",
-    "pivot": 193.05,
-    "stop": 184.18,
-    "r_ratio": 5.08
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "SOLS",
-    "category": "Base-Reset",
-    "pivot": 67.0,
-    "stop": 62.7,
-    "r_ratio": 5.99
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "GEHC",
-    "category": "Base-Reset",
-    "pivot": 84.11,
-    "stop": 81.13,
-    "r_ratio": 2.06
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "VNT",
-    "category": "Base-Reset",
-    "pivot": 44.48,
-    "stop": 42.89,
-    "r_ratio": 2.7
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "IDXX",
-    "category": "Base-Reset",
-    "pivot": 713.1,
-    "stop": 683.72,
-    "r_ratio": 2.48
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "CLH",
-    "category": "Liquidity Sweep",
-    "pivot": 287.28,
-    "stop": 273.62,
-    "r_ratio": 3.78
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "GPC",
-    "category": "Liquidity Sweep",
-    "pivot": 124.49,
-    "stop": 118.56,
-    "r_ratio": 4.75
-  },
-  {
     "date": "2026-11-20",
     "ticker": "SARO",
     "category": "Base-Reset",
@@ -1801,6 +1729,30 @@
   },
   {
     "date": "2026-12-24",
+    "ticker": "FCN",
+    "category": "Momentum Flag",
+    "pivot": 217.72,
+    "stop": 202.66,
+    "r_ratio": 2.6
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "MSM",
+    "category": "Base-Reset",
+    "pivot": 121.44,
+    "stop": 117.85,
+    "r_ratio": 3.93
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "PWR",
+    "category": "Base-Reset",
+    "pivot": 673.38,
+    "stop": 644.85,
+    "r_ratio": 4.27
+  },
+  {
+    "date": "2026-12-25",
     "ticker": "FCN",
     "category": "Momentum Flag",
     "pivot": 217.72,

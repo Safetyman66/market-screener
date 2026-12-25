@@ -1,22 +1,22 @@
 Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,valid,category,trigger,stop,daily_atr
-LITE,Alpha Flag,643.99,705.3,,615.0,12.8,,10.99,100.0,,,,,,,,19873,,,,,,,,,,,True,7.0,705.3,615.0,33.64
-SMCI,Alpha Flag,27.4,27.505,,25.68,6.64,,10.99,100.0,,,,,,,,154864,,,,,,,,,,,True,7.0,27.505,25.68,1.38
-FN,Alpha Flag,354.17,402.41,,341.68,15.09,,10.99,100.0,,,,,,,,4070,,,,,,,,,,,True,7.0,402.41,341.68,20.23
-BE,Alpha Flag,217.51,234.15,,202.68,13.44,,10.99,100.0,,,,,,,,63150,,,,,,,,,,,True,7.0,234.15,202.68,11.87
-P,Alpha Flag,139.19,139.44,,132.02,5.32,,10.99,100.0,,,,,,,,12711,,,,,,,,,,,True,7.0,139.44,132.02,5.74
-DELL,Alpha Flag,360.77,387.49,,339.47,12.39,,10.99,100.0,,,,,,,,33424,,,,,,,,,,,True,7.0,387.49,339.47,17.04
-CIEN,Alpha Flag,274.38,303.25,,267.21,11.88,,10.95,96.1,,,,,,,,12498,,,,,,,,,,,True,7.0,303.25,267.21,16.08
-VIAV,Alpha Flag,34.13,37.66,,33.5,11.05,,10.94,94.8,,,,,,,,21759,,,,,,,,,,,True,7.0,37.66,33.5,1.82
-TTMI,Alpha Flag,69.48,77.25,,67.61,12.48,,10.91,92.2,,,,,,,,16432,,,,,,,,,,,True,7.0,77.25,67.61,3.66
-SANM,Alpha Flag,178.18,189.543,,173.15,8.65,,10.88,89.0,,,,,,,,3641,,,,,,,,,,,True,7.0,189.543,173.15,7.67
-SMTC,Alpha Flag,116.48,128.66,,111.04,13.7,,10.88,88.8,,,,,,,,11664,,,,,,,,,,,True,7.0,128.66,111.04,6.53
-FFIV,Alpha Flag,448.04,478.25,,436.01,8.83,,10.73,73.6,,,,,,,,4520,,,,,,,,,,,True,7.0,478.25,436.01,23.25
-ORCL,Alpha Flag,117.82,126.0,,115.61,8.25,,10.54,55.1,,,,,,,,148476,,,,,,,,,,,True,7.0,126.0,115.61,4.99
-PH,Base-Reset,954.22,954.36,1099.94,936.85,1.83,8.32,4.07,100.0,0.01,15.3,2.3,-3.08,1.56x,False,609646.0,2133,BREAKOUT,#2 (16d),SAFE (35d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,
-PWR,Base-Reset,664.85,670.05,788.75,644.85,3.76,4.96,3.29,100.0,0.78,18.6,8.7,-0.759,1.32x,False,1508343.0,5279,BREAKOUT,#1 (86d),SAFE (56d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
-MSM,Base-Reset,120.91,120.92,133.95,117.33,2.97,3.63,2.78,100.0,0.01,10.8,6.7,-1.454,1.2x,False,861426.0,3014,BREAKOUT,#2 (1d),⚠️ CAUTION (13d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,
-SHC,Base-Reset,17.59,17.61,19.85,16.94,3.8,3.38,2.73,100.0,0.11,12.8,2.9,-0.223,1.07x,False,2389134.0,8361,BREAKOUT,#2 (20d),SAFE (61d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,,,,,,,,,,
-LFUS,Base-Reset,394.5,400.0,500.57,382.72,4.32,6.22,2.44,67.0,1.39,26.9,1.6,-3.767,0.95x,False,184348.0,645,BREAKOUT,#1 (2d),SAFE (34d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,,,,,
-PSN,Base-Reset,55.8,59.0,74.63,55.6,5.76,5.86,2.26,71.1,5.73,33.7,2.7,1.979,1.22x,False,1001753.0,3506,BREAKOUT,#2 (9d),SAFE (48d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
-MP,EMA Reclaim,40.08,40.08,,36.41,9.16,,10.86,87.0,,,,,,,,30952,,,,,,,,,,,True,6.0,40.08,36.41,2.94
-FCN,Momentum Flag,205.61,217.72,,202.66,6.92,2.6,3.03,21.4,,,,,,,336429.0,1177,BREAKOUT,#2 (20d),SAFE (63d),ZACKS #2 BUY,MATURING DRIFT: Late Rank 2 drift. Trail tactical stop tightly along 10 EMA.,60.5,13.0,6.9,5.5,0.71x,,,,,
+APP,Alpha Flag,505.65,509.68,,475.17,6.77,,10.95,96.1,,,,,,,,20677,,,,,,,,,,,True,7.0,509.68,475.17,24.38
+P,Alpha Flag,140.69,142.59,,133.64,6.28,,10.95,96.2,,,,,,,,12369,,,,,,,,,,,True,7.0,142.59,133.64,5.64
+RDDT,Alpha Flag,115.27,117.405,,109.34,6.87,,10.91,91.8,,,,,,,,21796,,,,,,,,,,,True,7.0,117.405,109.34,4.74
+AVGO,Alpha Flag,398.38,403.0,,380.21,5.66,,10.87,87.9,,,,,,,,118815,,,,,,,,,,,True,7.0,403.0,380.21,14.54
+SMCI,Alpha Flag,27.68,28.3,,25.99,8.16,,10.86,87.5,,,,,,,,153422,,,,,,,,,,,True,7.0,28.3,25.99,1.35
+CHWY,Alpha Flag,26.86,28.305,,25.76,8.99,,10.84,84.7,,,,,,,,34471,,,,,,,,,,,True,7.0,28.305,25.76,1.35
+LITE,Alpha Flag,632.33,705.3,,615.0,12.8,,10.84,85.3,,,,,,,,19557,,,,,,,,,,,True,7.0,705.3,615.0,32.56
+TTMI,Alpha Flag,68.74,77.25,,67.61,12.48,,10.74,75.3,,,,,,,,16145,,,,,,,,,,,True,7.0,77.25,67.61,3.42
+MTSI,Alpha Flag,245.41,275.77,,243.02,11.88,,10.72,73.3,,,,,,,,6476,,,,,,,,,,,True,7.0,275.77,243.02,13.41
+AVAV,Alpha Flag,135.39,147.6,,130.56,11.54,,10.72,73.1,,,,,,,,5894,,,,,,,,,,,True,7.0,147.6,130.56,8.08
+SANM,Alpha Flag,175.01,189.543,,173.15,8.65,,10.66,67.4,,,,,,,,3610,,,,,,,,,,,True,7.0,189.543,173.15,7.36
+FFIV,Alpha Flag,450.1,478.25,,441.8,7.62,,10.64,64.8,,,,,,,,4497,,,,,,,,,,,True,7.0,478.25,441.8,21.39
+VIAV,Alpha Flag,33.46,37.66,,33.38,11.36,,10.62,62.7,,,,,,,,21533,,,,,,,,,,,True,7.0,37.66,33.38,1.75
+WDC,Alpha Flag,359.77,383.5499,,340.61,11.2,,10.59,59.9,,,,,,,,29689,,,,,,,,,,,True,7.0,383.5499,340.61,17.19
+CIEN,Alpha Flag,267.35,301.44,,266.77,11.5,,10.53,54.0,,,,,,,,12315,,,,,,,,,,,True,7.0,301.44,266.77,15.45
+ORCL,Alpha Flag,120.04,126.0,,115.61,8.25,,10.48,48.8,,,,,,,,145140,,,,,,,,,,,True,7.0,126.0,115.61,4.71
+RMBS,Alpha Flag,94.35,98.91,,91.52,7.47,,10.47,48.1,,,,,,,,6412,,,,,,,,,,,True,7.0,98.91,91.52,4.16
+PWR,Base-Reset,667.85,673.38,788.75,644.85,4.24,4.27,2.63,93.1,0.83,18.1,9.1,2.826,0.53x,False,1403496.0,4912,BREAKOUT,#1 (87d),SAFE (55d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
+MSM,Base-Reset,120.01,121.44,133.95,117.85,2.96,3.93,2.46,86.2,1.19,11.6,5.8,-1.025,0.68x,False,827789.0,2897,BREAKOUT,#2 (2d),⚠️ CAUTION (12d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,
+MP,EMA Reclaim,41.56,41.56,,37.78,9.1,,10.95,96.0,,,,,,,,31938,,,,,,,,,,,True,6.0,41.56,37.78,3.03
+FCN,Momentum Flag,207.39,217.72,,202.66,6.92,2.6,4.16,78.2,,,,,,,329643.0,1153,BREAKOUT,#2 (21d),SAFE (62d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,60.5,14.0,6.9,5.5,0.69x,,,,,
