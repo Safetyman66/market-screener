@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "ticker": "SARO",
-    "category": "Base-Reset",
-    "pivot": 28.08,
-    "stop": 26.59,
-    "r_ratio": 5.26
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "CLH",
-    "category": "Liquidity Sweep",
-    "pivot": 286.29,
-    "stop": 273.62,
-    "r_ratio": 3.96
-  },
-  {
     "date": "2026-11-21",
     "ticker": "VNT",
     "category": "Base-Reset",
@@ -1753,6 +1737,30 @@
   },
   {
     "date": "2026-12-25",
+    "ticker": "FCN",
+    "category": "Momentum Flag",
+    "pivot": 217.72,
+    "stop": 202.66,
+    "r_ratio": 2.6
+  },
+  {
+    "date": "2026-12-26",
+    "ticker": "PWR",
+    "category": "Base-Reset",
+    "pivot": 673.38,
+    "stop": 644.85,
+    "r_ratio": 4.27
+  },
+  {
+    "date": "2026-12-26",
+    "ticker": "MSM",
+    "category": "Base-Reset",
+    "pivot": 121.44,
+    "stop": 117.85,
+    "r_ratio": 3.93
+  },
+  {
+    "date": "2026-12-26",
     "ticker": "FCN",
     "category": "Momentum Flag",
     "pivot": 217.72,
