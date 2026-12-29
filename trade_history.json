@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "ticker": "VNT",
-    "category": "Base-Reset",
-    "pivot": 44.76,
-    "stop": 42.62,
-    "r_ratio": 2.61
-  },
-  {
-    "date": "2026-11-21",
-    "ticker": "SARO",
-    "category": "Base-Reset",
-    "pivot": 28.08,
-    "stop": 26.42,
-    "r_ratio": 5.04
-  },
-  {
-    "date": "2026-11-21",
-    "ticker": "IDXX",
-    "category": "Base-Reset",
-    "pivot": 713.1,
-    "stop": 672.72,
-    "r_ratio": 2.45
-  },
-  {
     "date": "2026-11-24",
     "ticker": "RTX",
     "category": "Base-Reset",
@@ -1766,5 +1742,117 @@
     "pivot": 217.72,
     "stop": 202.66,
     "r_ratio": 2.6
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MSM",
+    "category": "Base-Reset",
+    "pivot": 121.44,
+    "stop": 118.65,
+    "r_ratio": 4.71
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ELV",
+    "category": "Base-Reset",
+    "pivot": 390.6,
+    "stop": 382.12,
+    "r_ratio": 7.15
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "NTAP",
+    "category": "Base-Reset",
+    "pivot": 208.0,
+    "stop": 199.44,
+    "r_ratio": 4.86
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SARO",
+    "category": "Base-Reset",
+    "pivot": 29.42,
+    "stop": 28.68,
+    "r_ratio": 7.48
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ILMN",
+    "category": "Base-Reset",
+    "pivot": 241.14,
+    "stop": 227.14,
+    "r_ratio": 5.53
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PWR",
+    "category": "Base-Reset",
+    "pivot": 673.38,
+    "stop": 651.71,
+    "r_ratio": 5.55
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "AVGO",
+    "category": "Base-Reset",
+    "pivot": 404.65,
+    "stop": 384.0,
+    "r_ratio": 4.41
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ENSG",
+    "category": "Base-Reset",
+    "pivot": 203.3,
+    "stop": 197.62,
+    "r_ratio": 3.07
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "STLD",
+    "category": "Base-Reset",
+    "pivot": 225.68,
+    "stop": 218.55,
+    "r_ratio": 8.91
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PH",
+    "category": "Base-Reset",
+    "pivot": 959.96,
+    "stop": 939.31,
+    "r_ratio": 6.88
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "JCI",
+    "category": "Base-Reset",
+    "pivot": 143.26,
+    "stop": 140.4,
+    "r_ratio": 6.48
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "FCN",
+    "category": "Momentum Flag",
+    "pivot": 217.72,
+    "stop": 202.66,
+    "r_ratio": 2.6
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SARO",
+    "category": "Momentum Flag",
+    "pivot": 30.08,
+    "stop": 27.94,
+    "r_ratio": 2.06
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ACM",
+    "category": "Momentum Flag",
+    "pivot": 86.94,
+    "stop": 80.08,
+    "r_ratio": 2.28
   }
 ]

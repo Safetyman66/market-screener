@@ -6188,5 +6188,9 @@
   "LNG": {
     "sector": "Energy",
     "industry": "Oil & Gas Storage & Transportation"
+  },
+  "SSNC": {
+    "sector": "Industrials",
+    "industry": "Research & Consulting Services"
   }
 }

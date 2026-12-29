@@ -1,22 +1,35 @@
 Ticker,Category,Close,Pivot_Trigger,Target_Price,Stop_Loss,Risk_%,R_Ratio,Conviction_Score,LVN_Score,Entry_Pivot_Gap_%,Macro_Headroom_%,Above_200_%,Hist_Now,Vol_Ratio,Is_Blue_Sky,ADV_20,1Min_Vol_Hurdle,Execution_Archetype,Zacks_Rank,Earnings_Risk,Structural_Catalyst,Execution_Protocol,Pole_Gain_%,Flag_Days,Flag_Depth_%,10d_Tightness_%,Vol_DryUp,valid,category,trigger,stop,daily_atr
-APP,Alpha Flag,505.65,509.68,,475.17,6.77,,10.95,96.1,,,,,,,,20677,,,,,,,,,,,True,7.0,509.68,475.17,24.38
-P,Alpha Flag,140.69,142.59,,133.64,6.28,,10.95,96.2,,,,,,,,12369,,,,,,,,,,,True,7.0,142.59,133.64,5.64
-RDDT,Alpha Flag,115.27,117.405,,109.34,6.87,,10.91,91.8,,,,,,,,21796,,,,,,,,,,,True,7.0,117.405,109.34,4.74
-AVGO,Alpha Flag,398.38,403.0,,380.21,5.66,,10.87,87.9,,,,,,,,118815,,,,,,,,,,,True,7.0,403.0,380.21,14.54
-SMCI,Alpha Flag,27.68,28.3,,25.99,8.16,,10.86,87.5,,,,,,,,153422,,,,,,,,,,,True,7.0,28.3,25.99,1.35
-LITE,Alpha Flag,632.33,705.3,,615.0,12.8,,10.84,85.3,,,,,,,,19557,,,,,,,,,,,True,7.0,705.3,615.0,32.56
-CHWY,Alpha Flag,26.86,28.305,,25.76,8.99,,10.84,84.7,,,,,,,,34471,,,,,,,,,,,True,7.0,28.305,25.76,1.35
-TTMI,Alpha Flag,68.74,77.25,,67.61,12.48,,10.74,75.3,,,,,,,,16145,,,,,,,,,,,True,7.0,77.25,67.61,3.42
-AVAV,Alpha Flag,135.39,147.6,,130.56,11.54,,10.72,73.1,,,,,,,,5894,,,,,,,,,,,True,7.0,147.6,130.56,8.08
-MTSI,Alpha Flag,245.41,275.77,,243.02,11.88,,10.72,73.3,,,,,,,,6476,,,,,,,,,,,True,7.0,275.77,243.02,13.41
-SANM,Alpha Flag,175.01,189.543,,173.15,8.65,,10.66,67.4,,,,,,,,3610,,,,,,,,,,,True,7.0,189.543,173.15,7.36
-FFIV,Alpha Flag,450.1,478.25,,441.8,7.62,,10.64,64.8,,,,,,,,4497,,,,,,,,,,,True,7.0,478.25,441.8,21.39
-VIAV,Alpha Flag,33.46,37.66,,33.38,11.36,,10.62,62.7,,,,,,,,21533,,,,,,,,,,,True,7.0,37.66,33.38,1.75
-WDC,Alpha Flag,359.77,383.5499,,340.61,11.2,,10.59,59.9,,,,,,,,29689,,,,,,,,,,,True,7.0,383.5499,340.61,17.19
-CIEN,Alpha Flag,267.35,301.44,,266.77,11.5,,10.53,54.0,,,,,,,,12315,,,,,,,,,,,True,7.0,301.44,266.77,15.45
-ORCL,Alpha Flag,120.04,126.0,,115.61,8.25,,10.48,48.8,,,,,,,,145140,,,,,,,,,,,True,7.0,126.0,115.61,4.71
-RMBS,Alpha Flag,94.35,98.91,,91.52,7.47,,10.47,48.1,,,,,,,,6412,,,,,,,,,,,True,7.0,98.91,91.52,4.16
-PWR,Base-Reset,667.85,673.38,788.75,644.85,4.24,4.27,2.63,93.1,0.83,18.1,9.0,2.875,0.53x,False,1403496.0,4912,BREAKOUT,#1 (88d),SAFE (54d),ZACKS #1 STRONG BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,,,,,,,,,,
-MSM,Base-Reset,120.01,121.44,133.95,117.85,2.96,3.93,2.46,86.2,1.19,11.6,5.8,-1.022,0.68x,False,827789.0,2897,BREAKOUT,#2 (3d),⚠️ CAUTION (11d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,
-MP,EMA Reclaim,41.56,41.56,,37.78,9.1,,10.95,96.0,,,,,,,,31938,,,,,,,,,,,True,6.0,41.56,37.78,3.03
-FCN,Momentum Flag,207.39,217.72,,202.66,6.92,2.6,4.16,78.2,,,,,,,329643.0,1153,BREAKOUT,#2 (22d),SAFE (61d),ZACKS #2 BUY,STANDARD RUNWAY: Full swing leeway. Void entry if opened >2.5% past pivot.,60.5,14.0,6.9,5.5,0.69x,,,,,
+AVGO,Alpha Flag,404.12,404.65,,385.92,4.63,,10.99,100.0,,,,,,,,117847,,,,,,,,,,,True,7.0,404.65,385.92,14.56
+SKYD,Alpha Flag,8.92,8.93,,8.39,6.05,,10.99,100.0,,,,,,,,80603,,,,,,,,,,,True,7.0,8.93,8.39,0.42
+CLF,Alpha Flag,13.7,13.83,,12.96,6.29,,10.98,98.8,,,,,,,,78353,,,,,,,,,,,True,7.0,13.83,12.96,0.59
+CHWY,Alpha Flag,26.18,28.305,,26.08,7.86,,10.92,93.5,,,,,,,,34543,,,,,,,,,,,True,7.0,28.305,26.08,1.41
+AVAV,Alpha Flag,130.62,147.6,,129.4,12.33,,10.91,91.8,,,,,,,,5854,,,,,,,,,,,True,7.0,147.6,129.4,8.42
+LITE,Alpha Flag,633.54,705.3,,610.0,13.51,,10.88,89.0,,,,,,,,19177,,,,,,,,,,,True,7.0,705.3,610.0,32.26
+SMCI,Alpha Flag,26.73,28.3,,25.21,10.92,,10.87,88.0,,,,,,,,151975,,,,,,,,,,,True,7.0,28.3,25.21,1.34
+ORCL,Alpha Flag,117.71,126.0,,115.45,8.37,,10.83,84.4,,,,,,,,143915,,,,,,,,,,,True,7.0,126.0,115.45,4.68
+P,Alpha Flag,137.76,142.59,,130.84,8.24,,10.82,83.3,,,,,,,,11990,,,,,,,,,,,True,7.0,142.59,130.84,5.54
+APP,Alpha Flag,499.06,509.68,,488.76,4.1,,10.71,71.8,,,,,,,,20518,,,,,,,,,,,True,7.0,509.68,488.76,23.03
+CIEN,Alpha Flag,266.31,301.44,,260.1,13.71,,10.63,63.7,,,,,,,,12184,,,,,,,,,,,True,7.0,301.44,260.1,15.09
+SANM,Alpha Flag,175.06,189.543,,170.53,10.03,,10.62,63.0,,,,,,,,3548,,,,,,,,,,,True,7.0,189.543,170.53,7.17
+WDC,Alpha Flag,358.47,383.5499,,340.61,11.2,,10.61,61.8,,,,,,,,29077,,,,,,,,,,,True,7.0,383.5499,340.61,17.13
+TTMI,Alpha Flag,68.48,77.25,,66.06,14.49,,10.58,59.5,,,,,,,,15798,,,,,,,,,,,True,7.0,77.25,66.06,3.39
+RDDT,Alpha Flag,112.08,117.405,,110.11,6.21,,10.55,55.8,,,,,,,,21820,,,,,,,,,,,True,7.0,117.405,110.11,4.6
+JBL,Alpha Flag,297.9,316.87,,294.66,7.01,,10.52,53.0,,,,,,,,5108,,,,,,,,,,,True,7.0,316.87,294.66,10.69
+RMBS,Alpha Flag,95.01,98.91,,91.52,7.47,,10.49,50.1,,,,,,,,6339,,,,,,,,,,,True,7.0,98.91,91.52,4.08
+NTAP,Base-Reset,200.73,208.0,240.87,199.44,4.12,4.86,5.81,73.0,3.62,20.0,18.0,-2.887,1.56x,False,2141296.0,7494,BREAKOUT,#1 (10d),SAFE (65d),ZACKS #1 STRONG BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+AVGO,Base-Reset,404.12,404.65,495.0,384.0,5.1,4.41,4.93,100.0,0.13,22.5,12.9,6.697,1.39x,False,33733919.0,118068,BREAKOUT,#2 (New),SAFE (64d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+PWR,Base-Reset,669.14,673.38,788.75,651.71,3.22,5.55,4.46,86.8,0.63,17.9,9.1,2.875,1.33x,False,1393679.0,4877,BREAKOUT,#2 (New),SAFE (51d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+MSM,Base-Reset,120.88,121.44,133.95,118.65,2.3,4.71,4.36,100.0,0.46,10.8,6.4,-1.022,1.7x,False,839551.0,2938,BREAKOUT,#2 (6d),⚠️ CAUTION (8d),ZACKS #2 BUY,DEFENSIVE RUNWAY: Blackout in <14d. Scale out at +1.5R or exit before day 7.,,,,,,,,,,
+JCI,Base-Reset,142.03,143.26,160.41,140.4,2.0,6.48,3.97,67.4,0.87,12.9,1.5,-0.93,1.5x,False,4366515.0,15282,BREAKOUT,#2 (New),SAFE (36d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+STLD,Base-Reset,225.33,225.68,288.74,218.55,3.16,8.91,3.69,98.2,0.16,28.1,1.3,-3.338,1.57x,False,1128170.0,3948,BREAKOUT,#2 (New),SAFE (29d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+ILMN,Base-Reset,234.18,241.14,309.35,227.14,5.81,5.53,3.61,59.7,2.97,32.1,17.9,-4.853,1.06x,False,1334928.0,4672,BREAKOUT,#2 (New),SAFE (37d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+PH,Base-Reset,958.17,959.96,1099.94,939.31,2.15,6.88,3.44,100.0,0.19,14.8,2.6,-0.836,1.09x,False,591008.0,2068,BREAKOUT,#2 (21d),SAFE (30d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+ELV,Base-Reset,390.14,390.6,450.69,382.12,2.17,7.15,2.99,97.3,0.12,15.5,1.1,-6.369,1.79x,False,1659988.0,5809,BREAKOUT,#2 (New),SAFE (30d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+ENSG,Base-Reset,200.8,203.3,218.0,197.62,2.79,3.07,2.07,72.6,1.25,8.6,10.9,2.878,2.07x,False,450148.0,1575,BREAKOUT,#2 (74d),SAFE (37d),ZACKS #2 BUY,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,,,,,,,,,,
+SARO,Base-Reset,29.02,29.42,34.48,28.68,2.52,7.48,1.96,59.2,1.38,18.8,9.7,0.722,1.52x,False,5309450.0,18583,BREAKOUT,#1 (New),SAFE (58d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,,,,,,,,,,
+TPR,EMA Reclaim,130.84,130.84,,125.8,3.85,,10.88,89.3,,,,,,,,10724,,,,,,,,,,,True,6.0,130.84,125.8,4.03
+CAR,EMA Reclaim,145.27,145.27,,138.07,4.96,,10.86,87.0,,,,,,,,1790,,,,,,,,,,,True,6.0,145.27,138.07,6.59
+MP,EMA Reclaim,42.09,42.09,,38.22,9.19,,10.83,83.9,,,,,,,,33775,,,,,,,,,,,True,6.0,42.09,38.22,3.1
+FCN,Momentum Flag,207.86,217.72,,202.66,6.92,2.6,4.16,78.1,,,,,,,334688.0,1171,BREAKOUT,#3 (New),SAFE (58d),TECHNICAL MOMENTUM,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,60.5,15.0,6.9,5.5,0.56x,,,,,
+SARO,Momentum Flag,29.02,30.08,,27.94,7.11,2.06,3.24,59.2,,,,,,,5309450.0,18583,BREAKOUT,#1 (New),SAFE (58d),ZACKS #1 STRONG BUY,PEAK DIFFUSION: Fresh Rank 1 revision. Full swing leeway to 3.0R+ expansion.,53.8,15.0,7.1,4.8,0.74x,,,,,
+ACM,Momentum Flag,80.49,86.94,,80.08,7.89,2.28,2.59,15.5,,,,,,,1476359.0,5167,BREAKOUT,#3 (41d),SAFE (41d),TECHNICAL MOMENTUM,TOM INFLOW TAILWIND: Automated allocations active. Standard trailing stop.,51.1,13.0,7.9,4.2,0.54x,,,,,
