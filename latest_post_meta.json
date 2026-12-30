@@ -1,11 +1,11 @@
 {
     "pdf_path": "daily_market_intelligence.pdf",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "regime_code": "CONTRACTION",
     "regime_status": "RED: STRUCTURAL CONTRACTION",
     "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
     "max_exposure": "0% - 20%",
-    "pct_above_200": 50.6,
+    "pct_above_200": 50.1,
     "primary_ticker": null,
     "slot_tickers": [],
     "focus_tickers": [],
@@ -16,7 +16,7 @@
         "entry_pivot": 216.53,
         "stop_loss": 207.64,
         "peak_high": 225.89,
-        "latest_close": 223.07,
+        "latest_close": 222.55,
         "max_gain_pct": 4.3,
         "r_multiple": 1.1
     },
@@ -30,41 +30,41 @@
         "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
         "max_exposure": "0% - 20%",
         "action_plan": "CAPITAL PRESERVATION POSTURE. Benchmarks trapped below 50 SMA / breadth compressed. Breakout failure rates peak here. Stand aside or trade small-sized liquidity sweeps only.",
-        "spy_c": 738.58,
+        "spy_c": 736.27,
         "spy_above_21": true,
         "spy_above_50": true,
         "spy_above_200": true,
-        "qqq_c": 678.67,
+        "qqq_c": 674.72,
         "qqq_above_21": true,
         "qqq_above_50": true,
         "qqq_above_200": false,
-        "tnx": 5.04,
-        "tnx_5d_chg": 0.5,
-        "oil": 80.84,
-        "oil_5d_chg": -4.1,
-        "pct_above_200": 50.6,
-        "pct_below_200": 49.4,
-        "momentum_count": 53,
+        "tnx": 5.06,
+        "tnx_5d_chg": 1.1,
+        "oil": 78.11,
+        "oil_5d_chg": -3.9,
+        "pct_above_200": 50.1,
+        "pct_below_200": 49.9,
+        "momentum_count": 48,
         "sweep_count": 0,
         "warnings": [
-            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.04% (+0.5% 5d). Multiple drag active."
+            "\u26a1 YIELD SURGE: 10-Yr Yield at 5.06% (+1.1% 5d). Multiple drag active."
         ],
         "calendar": [
-            "IN 1 DAY(S): FOMC MINUTES RELEASE",
-            "IN 3 DAY(S): JOBS REPORT / NFP",
-            "IN 15 DAYS: CPI INFLATION PRINT",
-            "IN 16 DAYS: PPI WHOLESALE INFLATION",
-            "IN 17 DAYS: Monthly OPEX"
+            "TODAY: FOMC MINUTES RELEASE",
+            "IN 2 DAY(S): JOBS REPORT / NFP",
+            "IN 14 DAYS: CPI INFLATION PRINT",
+            "IN 15 DAYS: PPI WHOLESALE INFLATION",
+            "IN 16 DAYS: Monthly OPEX"
         ],
         "seasonality": "DECEMBER RALLY: Turn-of-month allocations and window dressing.",
-        "days_to_opx": 17,
+        "days_to_opx": 16,
         "opx_label": "Monthly OPEX"
     },
     "macro_events": [
-        "IN 1 DAY(S): FOMC MINUTES RELEASE",
-        "IN 3 DAY(S): JOBS REPORT / NFP",
-        "IN 15 DAYS: CPI INFLATION PRINT",
-        "IN 16 DAYS: PPI WHOLESALE INFLATION",
-        "IN 17 DAYS: Monthly OPEX"
+        "TODAY: FOMC MINUTES RELEASE",
+        "IN 2 DAY(S): JOBS REPORT / NFP",
+        "IN 14 DAYS: CPI INFLATION PRINT",
+        "IN 15 DAYS: PPI WHOLESALE INFLATION",
+        "IN 16 DAYS: Monthly OPEX"
     ]
 }
