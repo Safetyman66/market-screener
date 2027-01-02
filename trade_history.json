@@ -1,77 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "ticker": "CTAS",
-    "category": "Pocket Pivot",
-    "pivot": 228.93,
-    "stop": 222.12,
-    "r_ratio": 2.83
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "MSFT",
-    "category": "Liquidity Sweep",
-    "pivot": 493.44,
-    "stop": 475.0,
-    "r_ratio": 3.78
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "AME",
-    "category": "Liquidity Sweep",
-    "pivot": 228.0,
-    "stop": 218.88,
-    "r_ratio": 3.7
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "OKE",
-    "category": "Liquidity Sweep",
-    "pivot": 86.84,
-    "stop": 82.12,
-    "r_ratio": 2.85
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "PH",
-    "category": "Liquidity Sweep",
-    "pivot": 899.13,
-    "stop": 861.51,
-    "r_ratio": 5.38
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "VNOM",
-    "category": "Liquidity Sweep",
-    "pivot": 41.13,
-    "stop": 38.99,
-    "r_ratio": 4.75
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "OXY",
-    "category": "Liquidity Sweep",
-    "pivot": 54.5,
-    "stop": 52.29,
-    "r_ratio": 6.16
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "GPC",
-    "category": "Liquidity Sweep",
-    "pivot": 124.64,
-    "stop": 116.72,
-    "r_ratio": 3.52
-  },
-  {
-    "date": "2026-11-27",
-    "ticker": "PR",
-    "category": "Liquidity Sweep",
-    "pivot": 21.53,
-    "stop": 20.56,
-    "r_ratio": 4.93
-  },
-  {
     "date": "2026-11-28",
     "ticker": "VRSN",
     "category": "Pocket Pivot",
@@ -1889,6 +1817,54 @@
   },
   {
     "date": "2027-01-01",
+    "ticker": "HQY",
+    "category": "Pocket Pivot",
+    "pivot": 103.4,
+    "stop": 100.68,
+    "r_ratio": 2.54
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "AVGO",
+    "category": "Base-Reset",
+    "pivot": 405.65,
+    "stop": 385.25,
+    "r_ratio": 5.56
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "NTAP",
+    "category": "Base-Reset",
+    "pivot": 208.0,
+    "stop": 199.81,
+    "r_ratio": 4.83
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "ELV",
+    "category": "Base-Reset",
+    "pivot": 396.54,
+    "stop": 387.95,
+    "r_ratio": 7.04
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "TPR",
+    "category": "Base-Reset",
+    "pivot": 134.65,
+    "stop": 130.5,
+    "r_ratio": 8.02
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "GKOS",
+    "category": "Momentum Flag",
+    "pivot": 281.6,
+    "stop": 269.57,
+    "r_ratio": 4.22
+  },
+  {
+    "date": "2027-01-02",
     "ticker": "HQY",
     "category": "Pocket Pivot",
     "pivot": 103.4,

@@ -1,6 +1,6 @@
 {
     "pdf_path": "daily_market_intelligence.pdf",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "regime_code": "CONTRACTION",
     "regime_status": "RED: STRUCTURAL CONTRACTION",
     "posture_box": "[!] DEFENSIVE POSTURE: CASH PRESERVATION / RISK-OFF",
@@ -50,19 +50,17 @@
             "\u26a1 YIELD SURGE: 10-Yr Yield at 5.2% (+3.4% 5d). Multiple drag active."
         ],
         "calendar": [
-            "TODAY: JOBS REPORT / NFP",
-            "IN 12 DAYS: CPI INFLATION PRINT",
-            "IN 13 DAYS: PPI WHOLESALE INFLATION",
-            "IN 14 DAYS: Monthly OPEX"
+            "IN 11 DAYS: CPI INFLATION PRINT",
+            "IN 12 DAYS: PPI WHOLESALE INFLATION",
+            "IN 13 DAYS: Monthly OPEX"
         ],
         "seasonality": "JANUARY EFFECT: Institutional capital redeployment.",
-        "days_to_opx": 14,
+        "days_to_opx": 13,
         "opx_label": "Monthly OPEX"
     },
     "macro_events": [
-        "TODAY: JOBS REPORT / NFP",
-        "IN 12 DAYS: CPI INFLATION PRINT",
-        "IN 13 DAYS: PPI WHOLESALE INFLATION",
-        "IN 14 DAYS: Monthly OPEX"
+        "IN 11 DAYS: CPI INFLATION PRINT",
+        "IN 12 DAYS: PPI WHOLESALE INFLATION",
+        "IN 13 DAYS: Monthly OPEX"
     ]
 }
